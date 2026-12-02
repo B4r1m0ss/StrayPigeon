@@ -1,0 +1,129 @@
+{
+  "experiment": "real-mailbox file transfer (163->126), both endpoints on one host",
+  "size": 67108864,
+  "rounds": 1,
+  "ok": 1,
+  "sha_match": 1,
+  "rows": [
+    {
+      "round": 0,
+      "size": 67108864,
+      "shared": "/home/Yuxiang/stray-experiments/run-mail-file-1793973019-8b8992",
+      "A": {
+        "role": "initiator",
+        "side": "A",
+        "my_email_domain": "163.com",
+        "port": 40100,
+        "advertise": "127.0.0.1",
+        "peer_addr": [
+          "127.0.0.1",
+          40101
+        ],
+        "session_seconds": 10.539,
+        "quic_seconds": 0.041,
+        "connect_seconds": 10.58,
+        "states": [
+          [
+            "initiator",
+            "connected"
+          ]
+        ],
+        "errors": [],
+        "events": [
+          {
+            "kind": "state",
+            "state": "bound",
+            "name": "<mailbox-163-a>",
+            "peer": "<mailbox-126-a>"
+          },
+          {
+            "kind": "state",
+            "state": "peer_ready",
+            "peer": "45.253.244.137:37969",
+            "nat": "eim",
+            "candidates": 3
+          },
+          {
+            "kind": "state",
+            "state": "punching",
+            "peer": "45.253.244.137:37969",
+            "candidates": 3,
+            "window": 15.0
+          },
+          {
+            "kind": "state",
+            "state": "quic_ready",
+            "peer": "127.0.0.1:40101",
+            "sid": "d2d6d86752073b9bf15c9df0a9243d01"
+          }
+        ],
+        "file": {
+          "bytes": 67108864,
+          "seconds": 1.755124807357788,
+          "received": true,
+          "source_sha256": "782c0c5769f7f8104f10466c2253e8f7e863aad306f8d6d05e6294f76f2abf92",
+          "target_sha256": "782c0c5769f7f8104f10466c2253e8f7e863aad306f8d6d05e6294f76f2abf92",
+          "sha_match": true
+        }
+      },
+      "B": {
+        "role": "responder",
+        "side": "B",
+        "my_email_domain": "126.com",
+        "port": 40101,
+        "advertise": "127.0.0.1",
+        "peer_addr": [
+          "127.0.0.1",
+          40100
+        ],
+        "session_seconds": 10.487,
+        "quic_seconds": 0.052,
+        "connect_seconds": 10.539,
+        "states": [
+          [
+            "responder",
+            "connected"
+          ]
+        ],
+        "errors": [],
+        "events": [
+          {
+            "kind": "state",
+            "state": "bound",
+            "name": "<mailbox-126-a>",
+            "peer": "<mailbox-163-a>"
+          },
+          {
+            "kind": "state",
+            "state": "peer_ready",
+            "peer": "45.253.244.137:55930",
+            "nat": "eim",
+            "candidates": 3
+          },
+          {
+            "kind": "state",
+            "state": "punching",
+            "peer": "45.253.244.137:55930",
+            "candidates": 3,
+            "window": 15.0
+          },
+          {
+            "kind": "state",
+            "state": "quic_ready",
+            "peer": "127.0.0.1:40100",
+            "sid": "d2d6d86752073b9bf15c9df0a9243d01"
+          }
+        ],
+        "file": {
+          "bytes": 67108864,
+          "seconds": null,
+          "received": true,
+          "target_sha256": "782c0c5769f7f8104f10466c2253e8f7e863aad306f8d6d05e6294f76f2abf92",
+          "sha_match": null
+        }
+      },
+      "ok": true,
+      "sha_match": true
+    }
+  ]
+}

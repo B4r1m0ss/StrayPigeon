@@ -1,0 +1,45 @@
+mode=eim shared=/tmp/straypigeon-netns-1793905332-675825
+initiator_exit=0 responder_exit=0
+--- a.json
+{
+  "role": "initiator",
+  "advertise": "192.168.1.2",
+  "port": 40000,
+  "session_seconds": 0.503347635269165,
+  "quic_seconds": 0.06150317192077637,
+  "total_seconds": 0.5648508071899414,
+  "states": [
+    [
+      "initiator",
+      "connected"
+    ]
+  ],
+  "errors": [],
+  "idle_seconds": 6.010326623916626,
+  "file": {
+    "seconds": 0.14134454727172852,
+    "bytes": 4194304,
+    "received": true
+  }
+}--- b.json
+{
+  "role": "responder",
+  "advertise": "10.0.0.2",
+  "port": 40000,
+  "session_seconds": 0.4981973171234131,
+  "quic_seconds": 0.06317520141601562,
+  "total_seconds": 0.5613725185394287,
+  "states": [
+    [
+      "responder",
+      "connected"
+    ]
+  ],
+  "errors": [],
+  "idle_seconds": 6.009868144989014,
+  "file": {
+    "seconds": null,
+    "bytes": 4194304,
+    "received": true
+  }
+}

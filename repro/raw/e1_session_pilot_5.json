@@ -1,0 +1,362 @@
+[
+  {
+    "round": 0,
+    "runid": "full5-1793901321-0",
+    "A": {
+      "exit": 0,
+      "result": {
+        "event": "result",
+        "ok": true,
+        "connect_s": 10.752877473831177,
+        "role": "A",
+        "events": [
+          {
+            "t": 1793901323.8553913,
+            "state": "bound",
+            "peer": "peer"
+          },
+          {
+            "t": 1793901334.594631,
+            "state": "peer_ready",
+            "peer": "194.99.79.173:23757"
+          },
+          {
+            "t": 1793901334.5951371,
+            "state": "punching",
+            "peer": "194.99.79.173:23757"
+          },
+          {
+            "t": 1793901334.5954375,
+            "state": "connected",
+            "peer": "192.168.122.15:41101"
+          }
+        ],
+        "done": true,
+        "elapsed_s": 11.783929824829102
+      },
+      "stderr": ""
+    },
+    "B": {
+      "exit": 0,
+      "result": {
+        "event": "result",
+        "ok": true,
+        "connect_s": 12.724312543869019,
+        "role": "B",
+        "events": [
+          {
+            "t": 1793901321.8448405,
+            "state": "bound",
+            "peer": "peer"
+          },
+          {
+            "t": 1793901325.5486238,
+            "state": "peer_ready",
+            "peer": "194.99.79.173:57048"
+          },
+          {
+            "t": 1793901325.5488744,
+            "state": "punching",
+            "peer": "194.99.79.173:57048"
+          },
+          {
+            "t": 1793901334.5598686,
+            "state": "connected",
+            "peer": "192.168.122.139:41100"
+          }
+        ],
+        "done": true,
+        "elapsed_s": 13.755776405334473
+      },
+      "stderr": ""
+    }
+  },
+  {
+    "round": 1,
+    "runid": "full5-1793901336-1",
+    "A": {
+      "exit": 0,
+      "result": {
+        "event": "result",
+        "ok": true,
+        "connect_s": 10.78396487236023,
+        "role": "A",
+        "events": [
+          {
+            "t": 1793901338.7001119,
+            "state": "bound",
+            "peer": "peer"
+          },
+          {
+            "t": 1793901349.4727297,
+            "state": "peer_ready",
+            "peer": "194.99.79.173:23757"
+          },
+          {
+            "t": 1793901349.4729006,
+            "state": "punching",
+            "peer": "194.99.79.173:23757"
+          },
+          {
+            "t": 1793901349.4731848,
+            "state": "connected",
+            "peer": "192.168.122.15:41101"
+          }
+        ],
+        "done": true,
+        "elapsed_s": 11.814849615097046
+      },
+      "stderr": ""
+    },
+    "B": {
+      "exit": 0,
+      "result": {
+        "event": "result",
+        "ok": true,
+        "connect_s": 12.7430899143219,
+        "role": "B",
+        "events": [
+          {
+            "t": 1793901336.7064223,
+            "state": "bound",
+            "peer": "peer"
+          },
+          {
+            "t": 1793901340.9874885,
+            "state": "peer_ready",
+            "peer": "194.99.79.173:57048"
+          },
+          {
+            "t": 1793901340.9877594,
+            "state": "punching",
+            "peer": "194.99.79.173:57048"
+          },
+          {
+            "t": 1793901349.4388106,
+            "state": "connected",
+            "peer": "192.168.122.139:41100"
+          }
+        ],
+        "done": true,
+        "elapsed_s": 13.774664163589478
+      },
+      "stderr": ""
+    }
+  },
+  {
+    "round": 2,
+    "runid": "full5-1793901351-2",
+    "A": {
+      "exit": 0,
+      "result": {
+        "event": "result",
+        "ok": true,
+        "connect_s": 10.71152377128601,
+        "role": "A",
+        "events": [
+          {
+            "t": 1793901353.5679972,
+            "state": "bound",
+            "peer": "peer"
+          },
+          {
+            "t": 1793901364.270502,
+            "state": "peer_ready",
+            "peer": "194.99.79.173:23757"
+          },
+          {
+            "t": 1793901364.2706323,
+            "state": "punching",
+            "peer": "194.99.79.173:23757"
+          },
+          {
+            "t": 1793901364.2708485,
+            "state": "connected",
+            "peer": "192.168.122.15:41101"
+          }
+        ],
+        "done": true,
+        "elapsed_s": 11.742249488830566
+      },
+      "stderr": ""
+    },
+    "B": {
+      "exit": 0,
+      "result": {
+        "event": "result",
+        "ok": true,
+        "connect_s": 12.665467500686646,
+        "role": "B",
+        "events": [
+          {
+            "t": 1793901351.5834181,
+            "state": "bound",
+            "peer": "peer"
+          },
+          {
+            "t": 1793901355.8997812,
+            "state": "peer_ready",
+            "peer": "194.99.79.173:57048"
+          },
+          {
+            "t": 1793901355.90004,
+            "state": "punching",
+            "peer": "194.99.79.173:57048"
+          },
+          {
+            "t": 1793901364.2380054,
+            "state": "connected",
+            "peer": "192.168.122.139:41100"
+          }
+        ],
+        "done": true,
+        "elapsed_s": 13.697171926498413
+      },
+      "stderr": ""
+    }
+  },
+  {
+    "round": 3,
+    "runid": "full5-1793901366-3",
+    "A": {
+      "exit": 0,
+      "result": {
+        "event": "result",
+        "ok": true,
+        "connect_s": 6.900502681732178,
+        "role": "A",
+        "events": [
+          {
+            "t": 1793901368.3689866,
+            "state": "bound",
+            "peer": "peer"
+          },
+          {
+            "t": 1793901375.2596557,
+            "state": "peer_ready",
+            "peer": "194.99.79.173:23757"
+          },
+          {
+            "t": 1793901375.259848,
+            "state": "punching",
+            "peer": "194.99.79.173:23757"
+          },
+          {
+            "t": 1793901375.260145,
+            "state": "connected",
+            "peer": "192.168.122.15:41101"
+          }
+        ],
+        "done": true,
+        "elapsed_s": 7.9319469928741455
+      },
+      "stderr": ""
+    },
+    "B": {
+      "exit": 0,
+      "result": {
+        "event": "result",
+        "ok": true,
+        "connect_s": 8.859347820281982,
+        "role": "B",
+        "events": [
+          {
+            "t": 1793901366.3772392,
+            "state": "bound",
+            "peer": "peer"
+          },
+          {
+            "t": 1793901370.706186,
+            "state": "peer_ready",
+            "peer": "194.99.79.173:57048"
+          },
+          {
+            "t": 1793901370.7063632,
+            "state": "punching",
+            "peer": "194.99.79.173:57048"
+          },
+          {
+            "t": 1793901375.2276556,
+            "state": "connected",
+            "peer": "192.168.122.139:41100"
+          }
+        ],
+        "done": true,
+        "elapsed_s": 9.890927076339722
+      },
+      "stderr": ""
+    }
+  },
+  {
+    "round": 4,
+    "runid": "full5-1793901377-4",
+    "A": {
+      "exit": 0,
+      "result": {
+        "event": "result",
+        "ok": true,
+        "connect_s": 10.869673490524292,
+        "role": "A",
+        "events": [
+          {
+            "t": 1793901379.353097,
+            "state": "bound",
+            "peer": "peer"
+          },
+          {
+            "t": 1793901390.21393,
+            "state": "peer_ready",
+            "peer": "194.99.79.173:23757"
+          },
+          {
+            "t": 1793901390.214108,
+            "state": "punching",
+            "peer": "194.99.79.173:23757"
+          },
+          {
+            "t": 1793901390.2143855,
+            "state": "connected",
+            "peer": "192.168.122.15:41101"
+          }
+        ],
+        "done": true,
+        "elapsed_s": 11.901292562484741
+      },
+      "stderr": ""
+    },
+    "B": {
+      "exit": 0,
+      "result": {
+        "event": "result",
+        "ok": true,
+        "connect_s": 12.828837156295776,
+        "role": "B",
+        "events": [
+          {
+            "t": 1793901377.3628798,
+            "state": "bound",
+            "peer": "peer"
+          },
+          {
+            "t": 1793901381.1143987,
+            "state": "peer_ready",
+            "peer": "194.99.79.173:57048"
+          },
+          {
+            "t": 1793901381.114609,
+            "state": "punching",
+            "peer": "194.99.79.173:57048"
+          },
+          {
+            "t": 1793901390.18291,
+            "state": "connected",
+            "peer": "192.168.122.139:41100"
+          }
+        ],
+        "done": true,
+        "elapsed_s": 13.859124183654785
+      },
+      "stderr": ""
+    }
+  }
+]

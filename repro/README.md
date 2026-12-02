@@ -64,3 +64,25 @@ python3 aggregate.py --json         # 同上，机器可读
 - E2 的 PING-off 扩量批次（20 次）因 testbed 超时未计入，只保留 5 次有效样本，`e2_netns_batch2_summary.json` 里 `exit=124` 的行就是那些尝试。
 - E4 的 30 次里有 2 次 testbed 未起来，记录中 `shared` 为空。
 - E6b 只有 6 轮且呈双峰，不足以给出吞吐分布。
+
+---
+
+## P2PNA manuscript additions (2026-11-22)
+
+The P2PNA manuscript “The Price of a Mailbox: Measuring Asynchronous
+Signaling for Direct P2P Connection Setup” adds three experiments:
+
+- `data/x1_lan_40.json` + `data/x1_lan_40_summary.json` — 40 mailbox + 40 HTTP
+  randomized trials (Table 3, Figure 3);
+- `data/x2_renegotiation.json` — 20 baseline + 20 new-port sessions
+  (Table 4, Figure 4);
+- `data/received_latency.json` — 20 + 20 Received-header probe (§6.1);
+- `data/summary.json` — consolidated values;
+- `scripts/` — the X1/X2 harnesses, the HTTP rendezvous service, the Received
+  probe, and the analysis scripts;
+- `P2PNA_README.md` — the package-specific notes.
+
+The 25 files above remain the earlier 200-round campaign (Appendix A). The
+new files bring the total to 28 per-round JSON files. The P2PNA manuscript
+uses different table numbers from the earlier Chinese draft; use
+`P2PNA_README.md` for the mapping.

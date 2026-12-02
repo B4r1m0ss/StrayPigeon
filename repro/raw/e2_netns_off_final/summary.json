@@ -1,0 +1,59 @@
+{
+  "rows": [
+    {
+      "i": 1,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793964991-868440"
+    },
+    {
+      "i": 10,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793965891-882803"
+    },
+    {
+      "i": 2,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793965091-870068"
+    },
+    {
+      "i": 3,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793965191-871689"
+    },
+    {
+      "i": 4,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793965291-873261"
+    },
+    {
+      "i": 5,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793965391-874848"
+    },
+    {
+      "i": 6,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793965491-876393"
+    },
+    {
+      "i": 7,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793965591-878038"
+    },
+    {
+      "i": 8,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793965691-879642"
+    },
+    {
+      "i": 9,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793965791-881291"
+    }
+  ],
+  "summary": {
+    "n": 10,
+    "closed": 0,
+    "file_received": 0
+  }
+}

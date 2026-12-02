@@ -1,0 +1,14 @@
+{
+  "163": {
+    "email": "your-163-account@163.com",
+    "password": "your-app-password",
+    "imap": "imap.163.com",
+    "smtp": "smtp.163.com"
+  },
+  "126": {
+    "email": "your-126-account@126.com",
+    "password": "your-app-password",
+    "imap": "imap.126.com",
+    "smtp": "smtp.126.com"
+  }
+}

@@ -1,0 +1,12 @@
+mode=eim shared=/tmp/straypigeon-netns-1793901640-615518
+initiator_exit=1 responder_exit=1
+--- a.log
+[alice] INFO {'msg': 'bound', 'name': 'alice', 'peer': 'bob', 'port': 40000, 'role': 'initiator', 'signal': 'file', 'shared_dir': '/tmp/straypigeon-netns-1793901640-615518', 'advertise_host': '192.168.1.2', 'crypto': True, 'stun': ['10.0.0.2:3478'], 'keepalive': 15.0, 'replay_window': 120.0, 'quic_idle_timeout': 600.0, 'quic_ping_interval': 15.0, 'apdm_early_exit': True, 'imap_poll_interval': 0.5, 'imap_uid_cache': True}
+[alice] INFO {'msg': 'peer_ready', 'peer': '10.0.0.2:40000', 'peer_nat': 'unknown', 'peer_candidates': 2}
+QUIC handoff timeout; errors=[('initiator', 'handoff: TimeoutError: client QUIC handshake timed out')]; states=[('initiator', 'error')]
+Task was destroyed but it is pending!
+task: <Task pending name='Task-2' coro=<QuicChatProtocol._keepalive() done, defined at /home/Yuxiang/stray-experiments/e3test/p2p/quic_transport.py:67> wait_for=<Future pending cb=[shield.<locals>._outer_done_callback() at /usr/lib/python3.14/asyncio/tasks.py:994, Task.task_wakeup()]>>
+--- b.log
+[bob] INFO {'msg': 'bound', 'name': 'bob', 'peer': 'alice', 'port': 40000, 'role': 'responder', 'signal': 'file', 'shared_dir': '/tmp/straypigeon-netns-1793901640-615518', 'advertise_host': '10.0.0.2', 'crypto': True, 'stun': ['10.0.0.2:3478'], 'keepalive': 15.0, 'replay_window': 120.0, 'quic_idle_timeout': 600.0, 'quic_ping_interval': 15.0, 'apdm_early_exit': True, 'imap_poll_interval': 0.5, 'imap_uid_cache': True}
+[bob] INFO {'msg': 'peer_ready', 'peer': '10.0.0.1:40000', 'peer_nat': 'unknown', 'peer_candidates': 2}
+QUIC handoff timeout; errors=[('responder', 'handoff: TimeoutError: server QUIC handshake timed out')]; states=[('responder', 'error')]

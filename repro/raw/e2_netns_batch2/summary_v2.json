@@ -1,0 +1,19 @@
+{
+  "note": "valid excludes exit=124 testbed timeouts; the paper compares only valid off/on rows (5 vs 20)",
+  "groups": {
+    "off": {
+      "attempted": 35,
+      "valid": 5,
+      "closed": 5,
+      "file_received": 0,
+      "timeouts": 30
+    },
+    "on": {
+      "attempted": 25,
+      "valid": 25,
+      "closed": 0,
+      "file_received": 25,
+      "timeouts": 0
+    }
+  }
+}

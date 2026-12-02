@@ -1,0 +1,23 @@
+{
+  "note": "LAN netns, A-side transfer time; short files overstate steady throughput",
+  "groups": {
+    "268435456": {
+      "attempted": 5,
+      "ok": 5,
+      "median_s": 11.237,
+      "mbps": 191.1
+    },
+    "4194304": {
+      "attempted": 5,
+      "ok": 5,
+      "median_s": 0.142,
+      "mbps": 237.0
+    },
+    "67108864": {
+      "attempted": 5,
+      "ok": 5,
+      "median_s": 2.789,
+      "mbps": 192.5
+    }
+  }
+}

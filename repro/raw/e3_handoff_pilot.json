@@ -1,0 +1,387 @@
+{
+  "rows": [
+    {
+      "arm": "same_socket_direct",
+      "ok": true,
+      "connect_s": 0.00391077995300293,
+      "i": 0
+    },
+    {
+      "arm": "same_socket_direct",
+      "ok": true,
+      "connect_s": 0.002827167510986328,
+      "i": 1
+    },
+    {
+      "arm": "same_socket_direct",
+      "ok": true,
+      "connect_s": 0.0026922225952148438,
+      "i": 2
+    },
+    {
+      "arm": "same_socket_direct",
+      "ok": true,
+      "connect_s": 0.003009319305419922,
+      "i": 3
+    },
+    {
+      "arm": "same_socket_direct",
+      "ok": true,
+      "connect_s": 0.0028085708618164062,
+      "i": 4
+    },
+    {
+      "arm": "same_socket_direct",
+      "ok": true,
+      "connect_s": 0.0027282238006591797,
+      "i": 5
+    },
+    {
+      "arm": "same_socket_direct",
+      "ok": true,
+      "connect_s": 0.002963542938232422,
+      "i": 6
+    },
+    {
+      "arm": "same_socket_direct",
+      "ok": true,
+      "connect_s": 0.003074169158935547,
+      "i": 7
+    },
+    {
+      "arm": "same_socket_direct",
+      "ok": true,
+      "connect_s": 0.0029137134552001953,
+      "i": 8
+    },
+    {
+      "arm": "same_socket_direct",
+      "ok": true,
+      "connect_s": 0.003076791763305664,
+      "i": 9
+    },
+    {
+      "arm": "same_socket_direct",
+      "ok": true,
+      "connect_s": 0.0028281211853027344,
+      "i": 10
+    },
+    {
+      "arm": "same_socket_direct",
+      "ok": true,
+      "connect_s": 0.0027904510498046875,
+      "i": 11
+    },
+    {
+      "arm": "same_socket_direct",
+      "ok": true,
+      "connect_s": 0.002946615219116211,
+      "i": 12
+    },
+    {
+      "arm": "same_socket_direct",
+      "ok": true,
+      "connect_s": 0.0027184486389160156,
+      "i": 13
+    },
+    {
+      "arm": "same_socket_direct",
+      "ok": true,
+      "connect_s": 0.002979755401611328,
+      "i": 14
+    },
+    {
+      "arm": "same_socket_direct",
+      "ok": true,
+      "connect_s": 0.002938985824584961,
+      "i": 15
+    },
+    {
+      "arm": "same_socket_direct",
+      "ok": true,
+      "connect_s": 0.002683877944946289,
+      "i": 16
+    },
+    {
+      "arm": "same_socket_direct",
+      "ok": true,
+      "connect_s": 0.0029540061950683594,
+      "i": 17
+    },
+    {
+      "arm": "same_socket_direct",
+      "ok": true,
+      "connect_s": 0.0030069351196289062,
+      "i": 18
+    },
+    {
+      "arm": "same_socket_direct",
+      "ok": true,
+      "connect_s": 0.0028531551361083984,
+      "i": 19
+    },
+    {
+      "arm": "new_socket_direct",
+      "ok": true,
+      "connect_s": 0.0029969215393066406,
+      "i": 0
+    },
+    {
+      "arm": "new_socket_direct",
+      "ok": true,
+      "connect_s": 0.0055730342864990234,
+      "i": 1
+    },
+    {
+      "arm": "new_socket_direct",
+      "ok": true,
+      "connect_s": 0.002947092056274414,
+      "i": 2
+    },
+    {
+      "arm": "new_socket_direct",
+      "ok": true,
+      "connect_s": 0.0029120445251464844,
+      "i": 3
+    },
+    {
+      "arm": "new_socket_direct",
+      "ok": true,
+      "connect_s": 0.0032422542572021484,
+      "i": 4
+    },
+    {
+      "arm": "new_socket_direct",
+      "ok": true,
+      "connect_s": 0.0027179718017578125,
+      "i": 5
+    },
+    {
+      "arm": "new_socket_direct",
+      "ok": true,
+      "connect_s": 0.002834320068359375,
+      "i": 6
+    },
+    {
+      "arm": "new_socket_direct",
+      "ok": true,
+      "connect_s": 0.0030579566955566406,
+      "i": 7
+    },
+    {
+      "arm": "new_socket_direct",
+      "ok": true,
+      "connect_s": 0.003353595733642578,
+      "i": 8
+    },
+    {
+      "arm": "new_socket_direct",
+      "ok": true,
+      "connect_s": 0.002874612808227539,
+      "i": 9
+    },
+    {
+      "arm": "new_socket_direct",
+      "ok": true,
+      "connect_s": 0.00333404541015625,
+      "i": 10
+    },
+    {
+      "arm": "new_socket_direct",
+      "ok": true,
+      "connect_s": 0.0026254653930664062,
+      "i": 11
+    },
+    {
+      "arm": "new_socket_direct",
+      "ok": true,
+      "connect_s": 0.0027327537536621094,
+      "i": 12
+    },
+    {
+      "arm": "new_socket_direct",
+      "ok": true,
+      "connect_s": 0.0029468536376953125,
+      "i": 13
+    },
+    {
+      "arm": "new_socket_direct",
+      "ok": true,
+      "connect_s": 0.002817392349243164,
+      "i": 14
+    },
+    {
+      "arm": "new_socket_direct",
+      "ok": true,
+      "connect_s": 0.002600431442260742,
+      "i": 15
+    },
+    {
+      "arm": "new_socket_direct",
+      "ok": true,
+      "connect_s": 0.002978801727294922,
+      "i": 16
+    },
+    {
+      "arm": "new_socket_direct",
+      "ok": true,
+      "connect_s": 0.0027735233306884766,
+      "i": 17
+    },
+    {
+      "arm": "new_socket_direct",
+      "ok": true,
+      "connect_s": 0.002662181854248047,
+      "i": 18
+    },
+    {
+      "arm": "new_socket_direct",
+      "ok": true,
+      "connect_s": 0.0027930736541748047,
+      "i": 19
+    },
+    {
+      "arm": "same_socket_repunch",
+      "ok": true,
+      "connect_s": 0.0028324127197265625,
+      "i": 0
+    },
+    {
+      "arm": "same_socket_repunch",
+      "ok": true,
+      "connect_s": 0.002553701400756836,
+      "i": 1
+    },
+    {
+      "arm": "same_socket_repunch",
+      "ok": true,
+      "connect_s": 0.003135204315185547,
+      "i": 2
+    },
+    {
+      "arm": "same_socket_repunch",
+      "ok": true,
+      "connect_s": 0.002657651901245117,
+      "i": 3
+    },
+    {
+      "arm": "same_socket_repunch",
+      "ok": true,
+      "connect_s": 0.0028543472290039062,
+      "i": 4
+    },
+    {
+      "arm": "same_socket_repunch",
+      "ok": true,
+      "connect_s": 0.0028426647186279297,
+      "i": 5
+    },
+    {
+      "arm": "same_socket_repunch",
+      "ok": true,
+      "connect_s": 0.0026090145111083984,
+      "i": 6
+    },
+    {
+      "arm": "same_socket_repunch",
+      "ok": true,
+      "connect_s": 0.0027284622192382812,
+      "i": 7
+    },
+    {
+      "arm": "same_socket_repunch",
+      "ok": true,
+      "connect_s": 0.002569913864135742,
+      "i": 8
+    },
+    {
+      "arm": "same_socket_repunch",
+      "ok": true,
+      "connect_s": 0.0025005340576171875,
+      "i": 9
+    },
+    {
+      "arm": "same_socket_repunch",
+      "ok": true,
+      "connect_s": 0.002496957778930664,
+      "i": 10
+    },
+    {
+      "arm": "same_socket_repunch",
+      "ok": true,
+      "connect_s": 0.003032684326171875,
+      "i": 11
+    },
+    {
+      "arm": "same_socket_repunch",
+      "ok": true,
+      "connect_s": 0.002546072006225586,
+      "i": 12
+    },
+    {
+      "arm": "same_socket_repunch",
+      "ok": true,
+      "connect_s": 0.0024404525756835938,
+      "i": 13
+    },
+    {
+      "arm": "same_socket_repunch",
+      "ok": true,
+      "connect_s": 0.002820730209350586,
+      "i": 14
+    },
+    {
+      "arm": "same_socket_repunch",
+      "ok": true,
+      "connect_s": 0.0027625560760498047,
+      "i": 15
+    },
+    {
+      "arm": "same_socket_repunch",
+      "ok": true,
+      "connect_s": 0.0031261444091796875,
+      "i": 16
+    },
+    {
+      "arm": "same_socket_repunch",
+      "ok": true,
+      "connect_s": 0.0055043697357177734,
+      "i": 17
+    },
+    {
+      "arm": "same_socket_repunch",
+      "ok": true,
+      "connect_s": 0.0032165050506591797,
+      "i": 18
+    },
+    {
+      "arm": "same_socket_repunch",
+      "ok": true,
+      "connect_s": 0.003086566925048828,
+      "i": 19
+    }
+  ],
+  "summary": {
+    "new_socket_direct": {
+      "n_ok": 20,
+      "n": 20,
+      "median_s": 0.0028933286666870117,
+      "min_s": 0.002600431442260742,
+      "max_s": 0.0055730342864990234
+    },
+    "same_socket_direct": {
+      "n_ok": 20,
+      "n": 20,
+      "median_s": 0.002926349639892578,
+      "min_s": 0.002683877944946289,
+      "max_s": 0.00391077995300293
+    },
+    "same_socket_repunch": {
+      "n_ok": 20,
+      "n": 20,
+      "median_s": 0.0027916431427001953,
+      "min_s": 0.0024404525756835938,
+      "max_s": 0.0055043697357177734
+    }
+  }
+}

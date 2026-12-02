@@ -1,0 +1,45 @@
+mode=lan shared=/tmp/straypigeon-netns-1793907117-714326
+initiator_exit=0 responder_exit=0
+--- a.json
+{
+  "role": "initiator",
+  "advertise": "192.168.1.2",
+  "port": 40000,
+  "session_seconds": 0.5028278827667236,
+  "quic_seconds": 0.06158280372619629,
+  "total_seconds": 0.5644106864929199,
+  "states": [
+    [
+      "initiator",
+      "connected"
+    ]
+  ],
+  "errors": [],
+  "idle_seconds": 0.0,
+  "file": {
+    "seconds": 5.811941146850586,
+    "bytes": 67108864,
+    "received": true
+  }
+}--- b.json
+{
+  "role": "responder",
+  "advertise": "192.168.1.3",
+  "port": 40000,
+  "session_seconds": 0.50665283203125,
+  "quic_seconds": 0.0663447380065918,
+  "total_seconds": 0.5729975700378418,
+  "states": [
+    [
+      "responder",
+      "connected"
+    ]
+  ],
+  "errors": [],
+  "idle_seconds": 0.0,
+  "file": {
+    "seconds": null,
+    "bytes": 67108864,
+    "received": true
+  }
+}

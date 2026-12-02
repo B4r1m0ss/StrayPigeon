@@ -1,0 +1,8 @@
+{
+  "126": {"email": "<126-mailbox>", "password": "<app-password>", "imap": "imap.126.com", "smtp": "smtp.126.com", "legacy_tls": false},
+  "163": {"email": "<163-mailbox>", "password": "<app-password>", "imap": "imap.163.com", "smtp": "smtp.163.com", "legacy_tls": false},
+  "qq":  {"email": "<qq-mailbox>",  "password": "<app-password>", "imap": "imap.qq.com",  "smtp": "smtp.qq.com",  "legacy_tls": false},
+  "189": {"email": "<189-mailbox>", "password": "<app-password>", "imap": "imap.189.cn",  "smtp": "smtp.189.cn",  "legacy_tls": false, "slow": true},
+  "139": {"email": "<139-mailbox>", "password": "<app-password>", "imap": "imap.139.com", "smtp": "smtp.139.com", "legacy_tls": true},
+  "sina":{"email": "<sina-mailbox>","password": "<app-password>", "imap": "imap.sina.com", "smtp": "smtp.sina.com","legacy_tls": false}
+}

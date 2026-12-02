@@ -1,0 +1,7 @@
+wrote fig1_architecture.png
+wrote fig2_price.png
+wrote fig3_receiver.png
+wrote fig4_paced.png
+wrote fig5_lease.png
+wrote fig6_throughput.png
+wrote fig7_handoff.png

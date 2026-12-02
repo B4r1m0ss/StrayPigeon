@@ -1,0 +1,167 @@
+{
+  "pairs": [
+    {
+      "pair": "126->163",
+      "n": 3,
+      "inbox": 3,
+      "median_post": 9.627835035324097,
+      "errors": []
+    },
+    {
+      "pair": "126->189",
+      "n": 3,
+      "inbox": 3,
+      "median_post": 30.402621507644653,
+      "errors": []
+    },
+    {
+      "pair": "126->qq",
+      "n": 3,
+      "inbox": 3,
+      "median_post": 32.96530055999756,
+      "errors": []
+    },
+    {
+      "pair": "126->sina",
+      "n": 3,
+      "inbox": 3,
+      "median_post": 2.2229349613189697,
+      "errors": []
+    },
+    {
+      "pair": "163->126",
+      "n": 3,
+      "inbox": 3,
+      "median_post": 2.0358433723449707,
+      "errors": []
+    },
+    {
+      "pair": "163->189",
+      "n": 3,
+      "inbox": 3,
+      "median_post": 30.128587007522583,
+      "errors": []
+    },
+    {
+      "pair": "163->qq",
+      "n": 3,
+      "inbox": 3,
+      "median_post": 22.949352741241455,
+      "errors": []
+    },
+    {
+      "pair": "163->sina",
+      "n": 3,
+      "inbox": 3,
+      "median_post": 5.678940296173096,
+      "errors": []
+    },
+    {
+      "pair": "189->126",
+      "n": 3,
+      "inbox": 1,
+      "median_post": 5.500220537185669,
+      "errors": [
+        "TimeoutError:_ssl.c:1067: The handshake "
+      ]
+    },
+    {
+      "pair": "189->163",
+      "n": 3,
+      "inbox": 3,
+      "median_post": 10.1592857837677,
+      "errors": []
+    },
+    {
+      "pair": "189->qq",
+      "n": 3,
+      "inbox": 2,
+      "median_post": 27.858803153038025,
+      "errors": [
+        "SMTPAuthenticationError:(535, b'authenti"
+      ]
+    },
+    {
+      "pair": "189->sina",
+      "n": 3,
+      "inbox": 3,
+      "median_post": 2.0577070713043213,
+      "errors": []
+    },
+    {
+      "pair": "qq->126",
+      "n": 3,
+      "inbox": 3,
+      "median_post": 2.0661723613739014,
+      "errors": []
+    },
+    {
+      "pair": "qq->163",
+      "n": 3,
+      "inbox": 3,
+      "median_post": 9.65428876876831,
+      "errors": []
+    },
+    {
+      "pair": "qq->189",
+      "n": 3,
+      "inbox": 3,
+      "median_post": 11.752095699310303,
+      "errors": []
+    },
+    {
+      "pair": "qq->sina",
+      "n": 3,
+      "inbox": 3,
+      "median_post": 5.400428295135498,
+      "errors": []
+    },
+    {
+      "pair": "sina->126",
+      "n": 3,
+      "inbox": 2,
+      "median_post": 5.402679085731506,
+      "errors": [
+        "TimeoutError:_ssl.c:1067: The handshake "
+      ]
+    },
+    {
+      "pair": "sina->163",
+      "n": 3,
+      "inbox": 3,
+      "median_post": 10.147602558135986,
+      "errors": []
+    },
+    {
+      "pair": "sina->189",
+      "n": 3,
+      "inbox": 3,
+      "median_post": 26.14396619796753,
+      "errors": []
+    },
+    {
+      "pair": "sina->qq",
+      "n": 3,
+      "inbox": 2,
+      "median_post": 27.394474744796753,
+      "errors": [
+        "SSLEOFError:[SSL: UNEXPECTED_EOF_WHILE_R"
+      ]
+    }
+  ],
+  "receiver": {
+    "163": 9.900945663452148,
+    "189": 28.136276602745056,
+    "qq": 27.62663894891739,
+    "sina": 3.811681628227234,
+    "126": 3.734425723552704
+  },
+  "sender": {
+    "126": 20.015228271484375,
+    "163": 14.314146518707275,
+    "189": 7.829753160476685,
+    "qq": 7.527358531951904,
+    "sina": 18.145784378051758
+  },
+  "all_median": 9.900945663452148
+}

@@ -1,0 +1,76 @@
+{
+  "conditions": {
+    "ping_off": {
+      "exit": 1,
+      "shared": "/tmp/straypigeon-netns-1793901865-619310",
+      "a": {
+        "states": [
+          [
+            "initiator",
+            "connected"
+          ],
+          [
+            "initiator",
+            "closed"
+          ]
+        ],
+        "idle_seconds": 6.01237154006958,
+        "file": {
+          "seconds": 40.01363444328308,
+          "bytes": 4194304,
+          "received": false
+        }
+      },
+      "b": {
+        "states": [
+          [
+            "responder",
+            "connected"
+          ],
+          [
+            "responder",
+            "closed"
+          ]
+        ],
+        "idle_seconds": 6.011463165283203,
+        "file": {
+          "seconds": null,
+          "bytes": 0,
+          "received": false
+        }
+      }
+    },
+    "ping_on": {
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793901914-620134",
+      "a": {
+        "states": [
+          [
+            "initiator",
+            "connected"
+          ]
+        ],
+        "idle_seconds": 6.010284423828125,
+        "file": {
+          "seconds": 0.1212918758392334,
+          "bytes": 4194304,
+          "received": true
+        }
+      },
+      "b": {
+        "states": [
+          [
+            "responder",
+            "connected"
+          ]
+        ],
+        "idle_seconds": 6.009883403778076,
+        "file": {
+          "seconds": null,
+          "bytes": 4194304,
+          "received": true
+        }
+      }
+    }
+  }
+}

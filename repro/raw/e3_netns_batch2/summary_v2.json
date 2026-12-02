@@ -1,0 +1,26 @@
+{
+  "note": "valid = driver exit 0; the newsocket arm is expected to fail (handshake timeout), so valid=0 there is a result, not a defect",
+  "groups": {
+    "direct": {
+      "attempted": 34,
+      "valid": 34,
+      "ok": 34,
+      "timeouts": 0,
+      "median_quic_ms": 61.44
+    },
+    "newsocket": {
+      "attempted": 20,
+      "valid": 0,
+      "ok": 0,
+      "timeouts": 10,
+      "median_quic_ms": null
+    },
+    "repunch": {
+      "attempted": 34,
+      "valid": 34,
+      "ok": 34,
+      "timeouts": 0,
+      "median_quic_ms": 61.6
+    }
+  }
+}

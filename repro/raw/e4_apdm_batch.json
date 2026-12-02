@@ -1,0 +1,611 @@
+{
+  "summary": {
+    "n": 30,
+    "both_apdm": 28,
+    "both_punch_tx": 28,
+    "both_no_path": 28,
+    "symmetric_nat_seen": 0,
+    "p2p1_a_min": 0,
+    "p2p1_b_min": 0
+  },
+  "rows": [
+    {
+      "i": 1,
+      "shared": "/tmp/straypigeon-symmetric-1793905831-2920801",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 129,
+      "p2p1_b": 135
+    },
+    {
+      "i": 2,
+      "shared": null,
+      "exit": null
+    },
+    {
+      "i": 3,
+      "shared": "/tmp/straypigeon-symmetric-1793905842-2921202",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 129,
+      "p2p1_b": 135
+    },
+    {
+      "i": 4,
+      "shared": "/tmp/straypigeon-symmetric-1793905852-2921556",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 129,
+      "p2p1_b": 135
+    },
+    {
+      "i": 5,
+      "shared": "/tmp/straypigeon-symmetric-1793905863-2921914",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 129,
+      "p2p1_b": 135
+    },
+    {
+      "i": 6,
+      "shared": "/tmp/straypigeon-symmetric-1793905873-2922287",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 129,
+      "p2p1_b": 135
+    },
+    {
+      "i": 7,
+      "shared": null,
+      "exit": null
+    },
+    {
+      "i": 8,
+      "shared": "/tmp/straypigeon-symmetric-1793905884-2922706",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 129,
+      "p2p1_b": 135
+    },
+    {
+      "i": 9,
+      "shared": "/tmp/straypigeon-symmetric-1793905895-2923056",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 129,
+      "p2p1_b": 135
+    },
+    {
+      "i": 10,
+      "shared": "/tmp/straypigeon-symmetric-1793905905-2923419",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 129,
+      "p2p1_b": 135
+    },
+    {
+      "i": 11,
+      "shared": "/tmp/straypigeon-symmetric-1793905916-2923783",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 129,
+      "p2p1_b": 135
+    },
+    {
+      "i": 12,
+      "shared": "/tmp/straypigeon-symmetric-1793905926-2924154",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 132,
+      "p2p1_b": 135
+    },
+    {
+      "i": 13,
+      "shared": "/tmp/straypigeon-symmetric-1793905937-2924524",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 123,
+      "p2p1_b": 129
+    },
+    {
+      "i": 14,
+      "shared": "/tmp/straypigeon-symmetric-1793905947-2924873",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 129,
+      "p2p1_b": 135
+    },
+    {
+      "i": 15,
+      "shared": "/tmp/straypigeon-symmetric-1793905957-2925240",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 132,
+      "p2p1_b": 135
+    },
+    {
+      "i": 16,
+      "shared": "/tmp/straypigeon-symmetric-1793905968-2925603",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 129,
+      "p2p1_b": 135
+    },
+    {
+      "i": 17,
+      "shared": "/tmp/straypigeon-symmetric-1793905978-2925968",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 129,
+      "p2p1_b": 135
+    },
+    {
+      "i": 18,
+      "shared": "/tmp/straypigeon-symmetric-1793905989-2926316",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 129,
+      "p2p1_b": 135
+    },
+    {
+      "i": 19,
+      "shared": "/tmp/straypigeon-symmetric-1793905999-2926687",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 129,
+      "p2p1_b": 135
+    },
+    {
+      "i": 20,
+      "shared": "/tmp/straypigeon-symmetric-1793906010-2927033",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 129,
+      "p2p1_b": 135
+    },
+    {
+      "i": 21,
+      "shared": "/tmp/straypigeon-symmetric-1793906020-2927405",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 129,
+      "p2p1_b": 135
+    },
+    {
+      "i": 22,
+      "shared": "/tmp/straypigeon-symmetric-1793906031-2927753",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 129,
+      "p2p1_b": 135
+    },
+    {
+      "i": 23,
+      "shared": "/tmp/straypigeon-symmetric-1793906041-2928100",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 129,
+      "p2p1_b": 135
+    },
+    {
+      "i": 24,
+      "shared": "/tmp/straypigeon-symmetric-1793906052-2928450",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 132,
+      "p2p1_b": 135
+    },
+    {
+      "i": 25,
+      "shared": "/tmp/straypigeon-symmetric-1793906062-2928799",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 129,
+      "p2p1_b": 135
+    },
+    {
+      "i": 26,
+      "shared": "/tmp/straypigeon-symmetric-1793906073-2929156",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 129,
+      "p2p1_b": 135
+    },
+    {
+      "i": 27,
+      "shared": "/tmp/straypigeon-symmetric-1793906083-2929520",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 129,
+      "p2p1_b": 135
+    },
+    {
+      "i": 28,
+      "shared": "/tmp/straypigeon-symmetric-1793906094-2929870",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 129,
+      "p2p1_b": 135
+    },
+    {
+      "i": 29,
+      "shared": "/tmp/straypigeon-symmetric-1793906104-2930233",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 129,
+      "p2p1_b": 135
+    },
+    {
+      "i": 30,
+      "shared": "/tmp/straypigeon-symmetric-1793906115-2930575",
+      "exit": null,
+      "initiator": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "responder": {
+        "nat": "apdm",
+        "peer_nat": "apdm",
+        "punch_tx": true,
+        "punch_timeout": true,
+        "error": "E_NO_PATH"
+      },
+      "p2p1_a": 129,
+      "p2p1_b": 135
+    }
+  ]
+}

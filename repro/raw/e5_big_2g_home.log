@@ -1,0 +1,45 @@
+mode=lan shared=/home/Yuxiang/stray-experiments/tmp-e5-2g
+initiator_exit=0 responder_exit=0
+--- a.json
+{
+  "role": "initiator",
+  "advertise": "192.168.1.2",
+  "port": 40000,
+  "session_seconds": 0.5028414726257324,
+  "quic_seconds": 0.06235814094543457,
+  "total_seconds": 0.565199613571167,
+  "states": [
+    [
+      "initiator",
+      "connected"
+    ]
+  ],
+  "errors": [],
+  "idle_seconds": 0.0,
+  "file": {
+    "seconds": 54.45367169380188,
+    "bytes": 2147483648,
+    "received": true
+  }
+}--- b.json
+{
+  "role": "responder",
+  "advertise": "192.168.1.3",
+  "port": 40000,
+  "session_seconds": 0.502408504486084,
+  "quic_seconds": 0.05911564826965332,
+  "total_seconds": 0.5615241527557373,
+  "states": [
+    [
+      "responder",
+      "connected"
+    ]
+  ],
+  "errors": [],
+  "idle_seconds": 0.0,
+  "file": {
+    "seconds": null,
+    "bytes": 2147483648,
+    "received": true
+  }
+}

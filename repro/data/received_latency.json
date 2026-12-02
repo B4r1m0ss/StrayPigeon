@@ -1,0 +1,762 @@
+[
+  {
+    "ok": true,
+    "subject": "p2p1/lat17953359560/1",
+    "total_s": 3.5032129287719727,
+    "smtp_accept_s": 0.16428041458129883,
+    "submit_s": 0.2280292510986328,
+    "queue_s": 0.0,
+    "visible_after_last_s": 3.27518367767334,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.163.com (unknown [220.197.31.2])\r\n\tby gzmx17 (Coremail) with SMTP id nykvCgDHTGgVpwJr5XlnDA--.17073S2;\r\n\tSun, 22 Nov 2026 16:25:57 +0800 (CST)"
+    ],
+    "t0": 1795335956.7719707,
+    "t_accept": 1795335956.9362512,
+    "t_visible": 1795335960.2751837,
+    "src": "163",
+    "dst": "126",
+    "round": 0
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat17953359601/1",
+    "total_s": 3.991523504257202,
+    "smtp_accept_s": 0.15775775909423828,
+    "submit_s": -0.1877737045288086,
+    "queue_s": 0.0,
+    "visible_after_last_s": 4.179297208786011,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.163.com (unknown [220.197.31.3])\r\n\tby gzmx18 (Coremail) with SMTP id pSkvCgDHj5kapwJr2CD7DQ--.18895S2;\r\n\tSun, 22 Nov 2026 16:26:02 +0800 (CST)"
+    ],
+    "t0": 1795335962.1877737,
+    "t_accept": 1795335962.3455315,
+    "t_visible": 1795335966.1792972,
+    "src": "163",
+    "dst": "126",
+    "round": 1
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat17953359662/1",
+    "total_s": 3.5478320121765137,
+    "smtp_accept_s": 0.1617431640625,
+    "submit_s": -0.23217034339904785,
+    "queue_s": 0.0,
+    "visible_after_last_s": 3.7800023555755615,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.163.com (unknown [220.197.31.5])\r\n\tby gzmx5 (Coremail) with SMTP id pCkvCgDXDx0fpwJrEEkGDQ--.56006S2;\r\n\tSun, 22 Nov 2026 16:26:07 +0800 (CST)"
+    ],
+    "t0": 1795335967.2321703,
+    "t_accept": 1795335967.3939135,
+    "t_visible": 1795335970.7800024,
+    "src": "163",
+    "dst": "126",
+    "round": 2
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat17953359713/1",
+    "total_s": 3.6071441173553467,
+    "smtp_accept_s": 0.16373658180236816,
+    "submit_s": 0.16714692115783691,
+    "queue_s": 0.0,
+    "visible_after_last_s": 3.4399971961975098,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.163.com (unknown [117.135.210.3])\r\n\tby gzga-mx-mtada-g1-5 (Coremail) with SMTP id _____wD3j+4kpwJrsHaACw--.42600S2;\r\n\tSun, 22 Nov 2026 16:26:12 +0800 (CST)"
+    ],
+    "t0": 1795335971.832853,
+    "t_accept": 1795335971.9965897,
+    "t_visible": 1795335975.4399972,
+    "src": "163",
+    "dst": "126",
+    "round": 3
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat17953359764/1",
+    "total_s": 3.860697031021118,
+    "smtp_accept_s": 0.16171646118164062,
+    "submit_s": -0.41553235054016113,
+    "queue_s": 0.0,
+    "visible_after_last_s": 4.276229381561279,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.163.com (unknown [220.197.31.4])\r\n\tby gzga-mx-mtada-g1-2 (Coremail) with SMTP id _____wDntysopwJrl_B8DQ--.26955S2;\r\n\tSun, 22 Nov 2026 16:26:16 +0800 (CST)"
+    ],
+    "t0": 1795335976.4155324,
+    "t_accept": 1795335976.5772488,
+    "t_visible": 1795335980.2762294,
+    "src": "163",
+    "dst": "126",
+    "round": 4
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat17953359805/1",
+    "total_s": 3.635668992996216,
+    "smtp_accept_s": 0.16201472282409668,
+    "submit_s": -0.29003143310546875,
+    "queue_s": 0.0,
+    "visible_after_last_s": 3.9257004261016846,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.163.com (unknown [117.135.210.2])\r\n\tby gzmx13 (Coremail) with SMTP id mykvCgD3P5otpwJra_SqDA--.7848S2;\r\n\tSun, 22 Nov 2026 16:26:21 +0800 (CST)"
+    ],
+    "t0": 1795335981.2900314,
+    "t_accept": 1795335981.4520462,
+    "t_visible": 1795335984.9257004,
+    "src": "163",
+    "dst": "126",
+    "round": 5
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat17953359856/1",
+    "total_s": 3.6421170234680176,
+    "smtp_accept_s": 0.16100573539733887,
+    "submit_s": 0.01990795135498047,
+    "queue_s": 0.0,
+    "visible_after_last_s": 3.622209072113037,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.163.com (unknown [117.135.210.4])\r\n\tby gzmx9 (Coremail) with SMTP id rSkvCgD3f0sypwJrNUeXCw--.61284S2;\r\n\tSun, 22 Nov 2026 16:26:26 +0800 (CST)"
+    ],
+    "t0": 1795335985.980092,
+    "t_accept": 1795335986.1410978,
+    "t_visible": 1795335989.622209,
+    "src": "163",
+    "dst": "126",
+    "round": 6
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat17953359907/1",
+    "total_s": 3.717895269393921,
+    "smtp_accept_s": 0.157090425491333,
+    "submit_s": 0.3263874053955078,
+    "queue_s": 0.0,
+    "visible_after_last_s": 3.391507863998413,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.163.com (unknown [117.135.210.3])\r\n\tby gzmx21 (Coremail) with SMTP id qCkvCgC35883pwJrCAwGDg--.27690S2;\r\n\tSun, 22 Nov 2026 16:26:31 +0800 (CST)"
+    ],
+    "t0": 1795335990.6736126,
+    "t_accept": 1795335990.830703,
+    "t_visible": 1795335994.3915079,
+    "src": "163",
+    "dst": "126",
+    "round": 7
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat17953359948/1",
+    "total_s": 3.8877575397491455,
+    "smtp_accept_s": 0.2809934616088867,
+    "submit_s": -0.412050724029541,
+    "queue_s": 0.0,
+    "visible_after_last_s": 4.2998082637786865,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.163.com (unknown [117.135.210.3])\r\n\tby gzmx15 (Coremail) with SMTP id nSkvCgAHFVY7pwJr25MADg--.58541S2;\r\n\tSun, 22 Nov 2026 16:26:35 +0800 (CST)"
+    ],
+    "t0": 1795335995.4120507,
+    "t_accept": 1795335995.6930442,
+    "t_visible": 1795335999.2998083,
+    "src": "163",
+    "dst": "126",
+    "round": 8
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat17953359999/1",
+    "total_s": 3.7587831020355225,
+    "smtp_accept_s": 0.15914130210876465,
+    "submit_s": -0.3498561382293701,
+    "queue_s": 0.0,
+    "visible_after_last_s": 4.108639240264893,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.163.com (unknown [117.135.210.4])\r\n\tby gzga-mx-mtada-g0-5 (Coremail) with SMTP id _____wDnD0xApwJrpWEwCg--.13782S2;\r\n\tSun, 22 Nov 2026 16:26:40 +0800 (CST)"
+    ],
+    "t0": 1795336000.3498561,
+    "t_accept": 1795336000.5089974,
+    "t_visible": 1795336004.1086392,
+    "src": "163",
+    "dst": "126",
+    "round": 9
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat179533600410/1",
+    "total_s": 3.9145021438598633,
+    "smtp_accept_s": 0.16748666763305664,
+    "submit_s": -0.17069149017333984,
+    "queue_s": 0.0,
+    "visible_after_last_s": 4.085193634033203,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.163.com (unknown [220.197.31.4])\r\n\tby gzga-mx-mtada-g1-8 (Coremail) with SMTP id _____wDXr6NFpwJr4+cvDw--.31376S2;\r\n\tSun, 22 Nov 2026 16:26:45 +0800 (CST)"
+    ],
+    "t0": 1795336005.1706915,
+    "t_accept": 1795336005.3381782,
+    "t_visible": 1795336009.0851936,
+    "src": "163",
+    "dst": "126",
+    "round": 10
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat179533600911/1",
+    "total_s": 3.8703930377960205,
+    "smtp_accept_s": 0.15882015228271484,
+    "submit_s": -0.1392207145690918,
+    "queue_s": 0.0,
+    "visible_after_last_s": 4.009613752365112,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.163.com (unknown [117.135.210.2])\r\n\tby gzmx22 (Coremail) with SMTP id qSkvCgAnvBxKpwJr0x2zDA--.7193S2;\r\n\tSun, 22 Nov 2026 16:26:50 +0800 (CST)"
+    ],
+    "t0": 1795336010.1392207,
+    "t_accept": 1795336010.2980409,
+    "t_visible": 1795336014.0096138,
+    "src": "163",
+    "dst": "126",
+    "round": 11
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat179533601412/1",
+    "total_s": 3.8842084407806396,
+    "smtp_accept_s": 0.16071486473083496,
+    "submit_s": -0.0613560676574707,
+    "queue_s": 0.0,
+    "visible_after_last_s": 3.9455645084381104,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.163.com (unknown [220.197.31.3])\r\n\tby gzmx19 (Coremail) with SMTP id pikvCgD3v5NPpwJr+Pc9DA--.3239S2;\r\n\tSun, 22 Nov 2026 16:26:55 +0800 (CST)"
+    ],
+    "t0": 1795336015.061356,
+    "t_accept": 1795336015.222071,
+    "t_visible": 1795336018.9455645,
+    "src": "163",
+    "dst": "126",
+    "round": 12
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat179533601913/1",
+    "total_s": 3.917062759399414,
+    "smtp_accept_s": 0.167219877243042,
+    "submit_s": 6.29425048828125e-05,
+    "queue_s": 0.0,
+    "visible_after_last_s": 3.9169998168945312,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.163.com (unknown [117.135.210.4])\r\n\tby gzmx3 (Coremail) with SMTP id oikvCgCXB1ZUpwJr5TXGCw--.26867S2;\r\n\tSun, 22 Nov 2026 16:27:00 +0800 (CST)"
+    ],
+    "t0": 1795336019.999937,
+    "t_accept": 1795336020.167157,
+    "t_visible": 1795336023.9169998,
+    "src": "163",
+    "dst": "126",
+    "round": 13
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat179533602414/1",
+    "total_s": 4.041159152984619,
+    "smtp_accept_s": 0.16581439971923828,
+    "submit_s": 0.014421701431274414,
+    "queue_s": 0.0,
+    "visible_after_last_s": 4.026737451553345,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.163.com (unknown [220.197.31.3])\r\n\tby gzga-mx-mtada-g1-5 (Coremail) with SMTP id _____wDnzxFZpwJrHXmACw--.40761S2;\r\n\tSun, 22 Nov 2026 16:27:05 +0800 (CST)"
+    ],
+    "t0": 1795336024.9855783,
+    "t_accept": 1795336025.1513927,
+    "t_visible": 1795336029.0267375,
+    "src": "163",
+    "dst": "126",
+    "round": 14
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat179533602915/1",
+    "total_s": 4.0062031745910645,
+    "smtp_accept_s": 0.15853452682495117,
+    "submit_s": -0.08478474617004395,
+    "queue_s": 0.0,
+    "visible_after_last_s": 4.090987920761108,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.163.com (unknown [220.197.31.2])\r\n\tby gzmx9 (Coremail) with SMTP id rSkvCgD3H1depwJr6kiXCw--.62340S2;\r\n\tSun, 22 Nov 2026 16:27:10 +0800 (CST)"
+    ],
+    "t0": 1795336030.0847847,
+    "t_accept": 1795336030.2433193,
+    "t_visible": 1795336034.090988,
+    "src": "163",
+    "dst": "126",
+    "round": 15
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat179533603416/1",
+    "total_s": 4.024232625961304,
+    "smtp_accept_s": 0.15672063827514648,
+    "submit_s": -0.10200762748718262,
+    "queue_s": 0.0,
+    "visible_after_last_s": 4.126240253448486,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.163.com (unknown [117.135.210.2])\r\n\tby gzga-mx-mtada-g1-7 (Coremail) with SMTP id _____wDXL2ZjpwJrxEpVCg--.29892S2;\r\n\tSun, 22 Nov 2026 16:27:15 +0800 (CST)"
+    ],
+    "t0": 1795336035.1020076,
+    "t_accept": 1795336035.2587283,
+    "t_visible": 1795336039.1262403,
+    "src": "163",
+    "dst": "126",
+    "round": 16
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat179533603917/1",
+    "total_s": 4.052323818206787,
+    "smtp_accept_s": 0.16293668746948242,
+    "submit_s": -0.14267659187316895,
+    "queue_s": 0.0,
+    "visible_after_last_s": 4.195000410079956,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.163.com (unknown [220.197.31.3])\r\n\tby gzga-mx-mtada-g0-2 (Coremail) with SMTP id _____wD3Fx1opwJrOK9cDQ--.8643S2;\r\n\tSun, 22 Nov 2026 16:27:20 +0800 (CST)"
+    ],
+    "t0": 1795336040.1426766,
+    "t_accept": 1795336040.3056133,
+    "t_visible": 1795336044.1950004,
+    "src": "163",
+    "dst": "126",
+    "round": 17
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat179533604418/1",
+    "total_s": 4.110097646713257,
+    "smtp_accept_s": 0.1583702564239502,
+    "submit_s": -0.25288939476013184,
+    "queue_s": 0.0,
+    "visible_after_last_s": 4.362987041473389,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.163.com (unknown [117.135.210.5])\r\n\tby gzga-mx-mtada-g0-4 (Coremail) with SMTP id _____wDnF71tpwJr5qU1Cg--.32563S2;\r\n\tSun, 22 Nov 2026 16:27:25 +0800 (CST)"
+    ],
+    "t0": 1795336045.2528894,
+    "t_accept": 1795336045.4112597,
+    "t_visible": 1795336049.362987,
+    "src": "163",
+    "dst": "126",
+    "round": 18
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat179533604919/1",
+    "total_s": 4.148703575134277,
+    "smtp_accept_s": 0.16585063934326172,
+    "submit_s": -0.38210153579711914,
+    "queue_s": 0.0,
+    "visible_after_last_s": 4.5308051109313965,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.163.com (unknown [220.197.31.2])\r\n\tby gzga-mx-mtada-g0-7 (Coremail) with SMTP id _____wD3XwpypwJrK1ERCw--.17535S2;\r\n\tSun, 22 Nov 2026 16:27:30 +0800 (CST)"
+    ],
+    "t0": 1795336050.3821015,
+    "t_accept": 1795336050.5479522,
+    "t_visible": 1795336054.530805,
+    "src": "163",
+    "dst": "126",
+    "round": 19
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat17953360550/1",
+    "total_s": 12.956087589263916,
+    "smtp_accept_s": 0.16306018829345703,
+    "submit_s": 0.3502621650695801,
+    "queue_s": 0.0,
+    "visible_after_last_s": 12.605825424194336,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.126.com (unknown [220.197.31.7])\r\n\tby gzga-mx-mtada-g7-1 (Coremail) with SMTP id _____wDnF6J4pwJr9bVwBA--.16532S2;\r\n\tSun, 22 Nov 2026 16:27:36 +0800 (CST)"
+    ],
+    "t0": 1795336055.6497378,
+    "t_accept": 1795336055.812798,
+    "t_visible": 1795336068.6058254,
+    "src": "126",
+    "dst": "163",
+    "round": 0
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat17953360691/1",
+    "total_s": 13.235258340835571,
+    "smtp_accept_s": 0.16024374961853027,
+    "submit_s": 0.3321051597595215,
+    "queue_s": 0.0,
+    "visible_after_last_s": 12.90315318107605,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.126.com (unknown [117.135.210.6])\r\n\tby gzmx20 (Coremail) with SMTP id vSgvCgD3d6eFpwJrMzf4AQ--.55814S2;\r\n\tSun, 22 Nov 2026 16:27:50 +0800 (CST)"
+    ],
+    "t0": 1795336069.6678948,
+    "t_accept": 1795336069.8281386,
+    "t_visible": 1795336082.9031532,
+    "src": "126",
+    "dst": "163",
+    "round": 1
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat17953360832/1",
+    "total_s": 13.562621831893921,
+    "smtp_accept_s": 0.16892790794372559,
+    "submit_s": 0.04061102867126465,
+    "queue_s": 0.0,
+    "visible_after_last_s": 13.522010803222656,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.126.com (unknown [117.135.210.8])\r\n\tby gzmx13 (Coremail) with SMTP id tigvCgDnL4yUpwJrTk5IAg--.7342S2;\r\n\tSun, 22 Nov 2026 16:28:04 +0800 (CST)"
+    ],
+    "t0": 1795336083.959389,
+    "t_accept": 1795336084.1283169,
+    "t_visible": 1795336097.5220108,
+    "src": "126",
+    "dst": "163",
+    "round": 2
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat17953360983/1",
+    "total_s": 13.393369436264038,
+    "smtp_accept_s": 0.1646873950958252,
+    "submit_s": -0.5002589225769043,
+    "queue_s": 0.0,
+    "visible_after_last_s": 13.893628358840942,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.126.com (unknown [117.135.210.9])\r\n\tby gzga-mx-mtada-g9-6 (Coremail) with SMTP id _____wDX78+ipwJrVtm6BA--.5643S2;\r\n\tSun, 22 Nov 2026 16:28:18 +0800 (CST)"
+    ],
+    "t0": 1795336098.500259,
+    "t_accept": 1795336098.6649463,
+    "t_visible": 1795336111.8936284,
+    "src": "126",
+    "dst": "163",
+    "round": 3
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat17953361124/1",
+    "total_s": 13.413352727890015,
+    "smtp_accept_s": 0.16280269622802734,
+    "submit_s": 0.018070459365844727,
+    "queue_s": 0.0,
+    "visible_after_last_s": 13.39528226852417,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.126.com (unknown [117.135.210.9])\r\n\tby gzga-mx-mtada-g2-2 (Coremail) with SMTP id _____wDnt16xpwJro5NEAg--.15793S2;\r\n\tSun, 22 Nov 2026 16:28:33 +0800 (CST)"
+    ],
+    "t0": 1795336112.9819295,
+    "t_accept": 1795336113.1447322,
+    "t_visible": 1795336126.3952823,
+    "src": "126",
+    "dst": "163",
+    "round": 4
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat17953361265/1",
+    "total_s": 13.607478141784668,
+    "smtp_accept_s": 0.15785694122314453,
+    "submit_s": -0.4497532844543457,
+    "queue_s": 0.0,
+    "visible_after_last_s": 14.057231426239014,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.126.com (unknown [220.197.31.9])\r\n\tby gzga-mx-mtada-g6-3 (Coremail) with SMTP id _____wDnj5i_pwJrfHi4Ag--.32152S2;\r\n\tSun, 22 Nov 2026 16:28:47 +0800 (CST)"
+    ],
+    "t0": 1795336127.4497533,
+    "t_accept": 1795336127.6076102,
+    "t_visible": 1795336141.0572314,
+    "src": "126",
+    "dst": "163",
+    "round": 5
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat17953361416/1",
+    "total_s": 13.903154850006104,
+    "smtp_accept_s": 0.16150856018066406,
+    "submit_s": -0.08307194709777832,
+    "queue_s": 0.0,
+    "visible_after_last_s": 13.986226797103882,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.126.com (unknown [220.197.31.9])\r\n\tby gzmx23 (Coremail) with SMTP id sSgvCgD3N__OpwJrzuggAg--.5725S2;\r\n\tSun, 22 Nov 2026 16:29:02 +0800 (CST)"
+    ],
+    "t0": 1795336142.083072,
+    "t_accept": 1795336142.2445805,
+    "t_visible": 1795336155.9862268,
+    "src": "126",
+    "dst": "163",
+    "round": 6
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat17953361567/1",
+    "total_s": 13.581729650497437,
+    "smtp_accept_s": 0.16713571548461914,
+    "submit_s": -0.006579160690307617,
+    "queue_s": 0.0,
+    "visible_after_last_s": 13.588308811187744,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.126.com (unknown [117.135.210.6])\r\n\tby gzga-mx-mtada-g3-4 (Coremail) with SMTP id _____wDnT9LdpwJrA96+BA--.60478S2;\r\n\tSun, 22 Nov 2026 16:29:17 +0800 (CST)"
+    ],
+    "t0": 1795336157.0065792,
+    "t_accept": 1795336157.1737149,
+    "t_visible": 1795336170.5883088,
+    "src": "126",
+    "dst": "163",
+    "round": 7
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat17953361718/1",
+    "total_s": 14.011689186096191,
+    "smtp_accept_s": 0.2671971321105957,
+    "submit_s": 0.3580188751220703,
+    "queue_s": 0.0,
+    "visible_after_last_s": 13.653670310974121,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.126.com (unknown [220.197.31.7])\r\n\tby gzga-mx-mtada-g6-7 (Coremail) with SMTP id _____wD3d3fspwJraW0NAw--.7945S2;\r\n\tSun, 22 Nov 2026 16:29:32 +0800 (CST)"
+    ],
+    "t0": 1795336171.6419811,
+    "t_accept": 1795336171.9091783,
+    "t_visible": 1795336185.6536703,
+    "src": "126",
+    "dst": "163",
+    "round": 8
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat17953361869/1",
+    "total_s": 13.964130401611328,
+    "smtp_accept_s": 0.15941524505615234,
+    "submit_s": -0.6692016124725342,
+    "queue_s": 0.0,
+    "visible_after_last_s": 14.633332014083862,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.126.com (unknown [117.135.210.6])\r\n\tby gzmx25 (Coremail) with SMTP id sygvCgDnF7H6pwJrAyeAAg--.4280S2;\r\n\tSun, 22 Nov 2026 16:29:46 +0800 (CST)"
+    ],
+    "t0": 1795336186.6692016,
+    "t_accept": 1795336186.8286169,
+    "t_visible": 1795336200.633332,
+    "src": "126",
+    "dst": "163",
+    "round": 9
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat179533620110/1",
+    "total_s": 14.210260391235352,
+    "smtp_accept_s": 0.15870428085327148,
+    "submit_s": 0.3119626045227051,
+    "queue_s": 0.0,
+    "visible_after_last_s": 13.898297786712646,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.126.com (unknown [117.135.210.8])\r\n\tby gzmx14 (Coremail) with SMTP id tygvCgAXzZoKqAJra1R2Ag--.54042S2;\r\n\tSun, 22 Nov 2026 16:30:02 +0800 (CST)"
+    ],
+    "t0": 1795336201.6880374,
+    "t_accept": 1795336201.8467417,
+    "t_visible": 1795336215.8982978,
+    "src": "126",
+    "dst": "163",
+    "round": 10
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat179533621611/1",
+    "total_s": 14.322588443756104,
+    "smtp_accept_s": 0.16860270500183105,
+    "submit_s": 0.0449831485748291,
+    "queue_s": 0.0,
+    "visible_after_last_s": 14.277605295181274,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.126.com (unknown [220.197.31.9])\r\n\tby gzmx25 (Coremail) with SMTP id sygvCgDHp6oZqAJroCiAAg--.4477S2;\r\n\tSun, 22 Nov 2026 16:30:17 +0800 (CST)"
+    ],
+    "t0": 1795336216.9550169,
+    "t_accept": 1795336217.1236196,
+    "t_visible": 1795336231.2776053,
+    "src": "126",
+    "dst": "163",
+    "round": 11
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat179533623112/1",
+    "total_s": 14.441962003707886,
+    "smtp_accept_s": 0.16382455825805664,
+    "submit_s": -0.33487796783447266,
+    "queue_s": 0.0,
+    "visible_after_last_s": 14.776839971542358,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.126.com (unknown [220.197.31.8])\r\n\tby gzga-mx-mtada-g9-3 (Coremail) with SMTP id _____wD3l2QoqAJrTRGDAg--.11137S2;\r\n\tSun, 22 Nov 2026 16:30:32 +0800 (CST)"
+    ],
+    "t0": 1795336232.334878,
+    "t_accept": 1795336232.4987025,
+    "t_visible": 1795336246.77684,
+    "src": "126",
+    "dst": "163",
+    "round": 12
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat179533624713/1",
+    "total_s": 14.480570554733276,
+    "smtp_accept_s": 0.15651988983154297,
+    "submit_s": 0.212266206741333,
+    "queue_s": 0.0,
+    "visible_after_last_s": 14.268304347991943,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.126.com (unknown [220.197.31.6])\r\n\tby gzga-mx-mtada-g6-7 (Coremail) with SMTP id _____wDXjxo4qAJrBnINAw--.8781S2;\r\n\tSun, 22 Nov 2026 16:30:48 +0800 (CST)"
+    ],
+    "t0": 1795336247.7877338,
+    "t_accept": 1795336247.9442537,
+    "t_visible": 1795336262.2683043,
+    "src": "126",
+    "dst": "163",
+    "round": 13
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat179533626214/1",
+    "total_s": 14.430716514587402,
+    "smtp_accept_s": 0.17028498649597168,
+    "submit_s": -0.31308412551879883,
+    "queue_s": 0.0,
+    "visible_after_last_s": 14.743800640106201,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.126.com (unknown [220.197.31.7])\r\n\tby gzga-mx-mtada-g7-1 (Coremail) with SMTP id _____wDXD7NHqAJrn8hwBA--.17694S2;\r\n\tSun, 22 Nov 2026 16:31:03 +0800 (CST)"
+    ],
+    "t0": 1795336263.3130841,
+    "t_accept": 1795336263.483369,
+    "t_visible": 1795336277.7438006,
+    "src": "126",
+    "dst": "163",
+    "round": 14
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat179533627815/1",
+    "total_s": 14.854208946228027,
+    "smtp_accept_s": 0.16071486473083496,
+    "submit_s": 0.19066572189331055,
+    "queue_s": 0.0,
+    "visible_after_last_s": 14.663543224334717,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.126.com (unknown [220.197.31.9])\r\n\tby gzga-mx-mtada-g7-8 (Coremail) with SMTP id _____wDXD0BXqAJrOug8BA--.29271S2;\r\n\tSun, 22 Nov 2026 16:31:19 +0800 (CST)"
+    ],
+    "t0": 1795336278.8093343,
+    "t_accept": 1795336278.9700491,
+    "t_visible": 1795336293.6635432,
+    "src": "126",
+    "dst": "163",
+    "round": 15
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat179533629416/1",
+    "total_s": 14.919220447540283,
+    "smtp_accept_s": 0.160048246383667,
+    "submit_s": 0.3194692134857178,
+    "queue_s": 0.0,
+    "visible_after_last_s": 14.599751234054565,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.126.com (unknown [117.135.210.6])\r\n\tby gzga-mx-mtada-g5-4 (Coremail) with SMTP id _____wDX8atnqAJr+wvDAg--.3871S2;\r\n\tSun, 22 Nov 2026 16:31:35 +0800 (CST)"
+    ],
+    "t0": 1795336294.6805308,
+    "t_accept": 1795336294.840579,
+    "t_visible": 1795336309.5997512,
+    "src": "126",
+    "dst": "163",
+    "round": 16
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat179533631017/1",
+    "total_s": 15.234581470489502,
+    "smtp_accept_s": 0.16008353233337402,
+    "submit_s": 0.1586310863494873,
+    "queue_s": 0.0,
+    "visible_after_last_s": 15.075950384140015,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.126.com (unknown [220.197.31.9])\r\n\tby gzga-mx-mtada-g7-6 (Coremail) with SMTP id _____wDHT8B3qAJrGnQJAw--.50261S2;\r\n\tSun, 22 Nov 2026 16:31:51 +0800 (CST)"
+    ],
+    "t0": 1795336310.841369,
+    "t_accept": 1795336311.0014524,
+    "t_visible": 1795336326.0759504,
+    "src": "126",
+    "dst": "163",
+    "round": 17
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat179533632618/1",
+    "total_s": 15.013664484024048,
+    "smtp_accept_s": 0.1756911277770996,
+    "submit_s": -0.12960314750671387,
+    "queue_s": 0.0,
+    "visible_after_last_s": 15.143267631530762,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.126.com (unknown [117.135.210.8])\r\n\tby gzga-mx-mtada-g4-6 (Coremail) with SMTP id _____wDnl3aHqAJr4JQZBA--.64535S2;\r\n\tSun, 22 Nov 2026 16:32:07 +0800 (CST)"
+    ],
+    "t0": 1795336327.1296031,
+    "t_accept": 1795336327.3052943,
+    "t_visible": 1795336342.1432676,
+    "src": "126",
+    "dst": "163",
+    "round": 18
+  },
+  {
+    "ok": true,
+    "subject": "p2p1/lat179533634219/1",
+    "total_s": 15.313934326171875,
+    "smtp_accept_s": 0.16522669792175293,
+    "submit_s": -0.2017967700958252,
+    "queue_s": 0.0,
+    "visible_after_last_s": 15.5157310962677,
+    "received_count": 1,
+    "received": [
+      "from m16.mail.126.com (unknown [220.197.31.6])\r\n\tby gzmx14 (Coremail) with SMTP id tygvCgC3_4KXqAJrtVp2Ag--.55249S2;\r\n\tSun, 22 Nov 2026 16:32:23 +0800 (CST)"
+    ],
+    "t0": 1795336343.2017968,
+    "t_accept": 1795336343.3670235,
+    "t_visible": 1795336358.515731,
+    "src": "126",
+    "dst": "163",
+    "round": 19
+  }
+]

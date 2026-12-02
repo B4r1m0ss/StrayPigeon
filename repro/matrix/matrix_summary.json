@@ -1,0 +1,461 @@
+{
+  "n_rows": 157,
+  "pairs": {
+    "126->163": {
+      "n": 10,
+      "inbox": 10,
+      "found": 10,
+      "junk": 0,
+      "median_total": 10.554081797599792,
+      "p95_total": 10.572461104393005,
+      "max_total": 10.573299884796143,
+      "median_smtp_accept": 0.417178750038147,
+      "median_submit": 0.16905629634857178,
+      "median_visible": 10.336067080497742,
+      "errors": {}
+    },
+    "126->qq": {
+      "n": 6,
+      "inbox": 6,
+      "found": 6,
+      "junk": 0,
+      "median_total": 40.53180158138275,
+      "p95_total": 41.16823822259903,
+      "max_total": 41.30363917350769,
+      "median_smtp_accept": 0.3990316390991211,
+      "median_submit": 0.11634790897369385,
+      "median_visible": 40.46906554698944,
+      "errors": {}
+    },
+    "126->189": {
+      "n": 9,
+      "inbox": 9,
+      "found": 9,
+      "junk": 0,
+      "median_total": 30.576441764831543,
+      "p95_total": 30.84346647262573,
+      "max_total": 30.878775119781494,
+      "median_smtp_accept": 0.4176502227783203,
+      "median_submit": null,
+      "median_visible": null,
+      "errors": {}
+    },
+    "126->139": {
+      "n": 4,
+      "inbox": 0,
+      "found": 0,
+      "junk": 0,
+      "median_total": null,
+      "p95_total": null,
+      "max_total": null,
+      "median_smtp_accept": null,
+      "median_submit": null,
+      "median_visible": null,
+      "errors": {
+        "not_visible": 4
+      }
+    },
+    "126->sina": {
+      "n": 3,
+      "inbox": 3,
+      "found": 3,
+      "junk": 0,
+      "median_total": 2.398583173751831,
+      "p95_total": 5.850803542137146,
+      "max_total": 6.234383583068848,
+      "median_smtp_accept": 0.42304515838623047,
+      "median_submit": 0.9711050987243652,
+      "median_visible": 1.3936989307403564,
+      "errors": {}
+    },
+    "163->126": {
+      "n": 5,
+      "inbox": 5,
+      "found": 5,
+      "junk": 0,
+      "median_total": 1.7366619110107422,
+      "p95_total": 4.1435110569000235,
+      "max_total": 4.739786148071289,
+      "median_smtp_accept": 0.4211735725402832,
+      "median_submit": 0.11811661720275879,
+      "median_visible": 1.38323974609375,
+      "errors": {}
+    },
+    "163->qq": {
+      "n": 5,
+      "inbox": 5,
+      "found": 5,
+      "junk": 0,
+      "median_total": 40.59214735031128,
+      "p95_total": 41.927697610855105,
+      "max_total": 42.21476602554321,
+      "median_smtp_accept": 0.4183542728424072,
+      "median_submit": 0.14725971221923828,
+      "median_visible": 40.44488763809204,
+      "errors": {}
+    },
+    "163->189": {
+      "n": 5,
+      "inbox": 5,
+      "found": 5,
+      "junk": 0,
+      "median_total": 30.667738914489746,
+      "p95_total": 30.715385150909423,
+      "max_total": 30.718746185302734,
+      "median_smtp_accept": 0.41770339012145996,
+      "median_submit": null,
+      "median_visible": null,
+      "errors": {}
+    },
+    "163->139": {
+      "n": 5,
+      "inbox": 0,
+      "found": 0,
+      "junk": 0,
+      "median_total": null,
+      "p95_total": null,
+      "max_total": null,
+      "median_smtp_accept": null,
+      "median_submit": null,
+      "median_visible": null,
+      "errors": {
+        "not_visible": 5
+      }
+    },
+    "163->sina": {
+      "n": 5,
+      "inbox": 5,
+      "found": 5,
+      "junk": 0,
+      "median_total": 2.6100106239318848,
+      "p95_total": 3.3740213871002194,
+      "max_total": 3.5357675552368164,
+      "median_smtp_accept": 0.4229590892791748,
+      "median_submit": 0.802574872970581,
+      "median_visible": 1.904904842376709,
+      "errors": {}
+    },
+    "qq->126": {
+      "n": 5,
+      "inbox": 5,
+      "found": 5,
+      "junk": 0,
+      "median_total": 2.7416906356811523,
+      "p95_total": 4.961712408065796,
+      "max_total": 5.354200124740601,
+      "median_smtp_accept": 0.7486236095428467,
+      "median_submit": -0.6497220993041992,
+      "median_visible": 1.5993010997772217,
+      "errors": {}
+    },
+    "qq->163": {
+      "n": 5,
+      "inbox": 3,
+      "found": 3,
+      "junk": 0,
+      "median_total": 10.329900979995728,
+      "p95_total": 10.891816473007202,
+      "max_total": 10.954251527786255,
+      "median_smtp_accept": 0.7399802207946777,
+      "median_submit": 0.059212684631347656,
+      "median_visible": 9.22879433631897,
+      "errors": {
+        "SMTPServerDisconnected": 2
+      }
+    },
+    "qq->189": {
+      "n": 5,
+      "inbox": 1,
+      "found": 1,
+      "junk": 0,
+      "median_total": 30.806851625442505,
+      "p95_total": 30.806851625442505,
+      "max_total": 30.806851625442505,
+      "median_smtp_accept": 0.793278694152832,
+      "median_submit": null,
+      "median_visible": null,
+      "errors": {
+        "SMTPServerDisconnected": 4
+      }
+    },
+    "qq->139": {
+      "n": 5,
+      "inbox": 0,
+      "found": 0,
+      "junk": 0,
+      "median_total": null,
+      "p95_total": null,
+      "max_total": null,
+      "median_smtp_accept": null,
+      "median_submit": null,
+      "median_visible": null,
+      "errors": {
+        "not_visible": 1,
+        "SMTPServerDisconnected": 4
+      }
+    },
+    "qq->sina": {
+      "n": 5,
+      "inbox": 0,
+      "found": 0,
+      "junk": 0,
+      "median_total": null,
+      "p95_total": null,
+      "max_total": null,
+      "median_smtp_accept": null,
+      "median_submit": null,
+      "median_visible": null,
+      "errors": {
+        "SMTPServerDisconnected": 5
+      }
+    },
+    "189->126": {
+      "n": 5,
+      "inbox": 5,
+      "found": 5,
+      "junk": 0,
+      "median_total": 1.242182970046997,
+      "p95_total": 4.41627287864685,
+      "max_total": 5.201380968093872,
+      "median_smtp_accept": 0.4597485065460205,
+      "median_submit": null,
+      "median_visible": null,
+      "errors": {}
+    },
+    "189->163": {
+      "n": 5,
+      "inbox": 5,
+      "found": 5,
+      "junk": 0,
+      "median_total": 10.622266292572021,
+      "p95_total": 10.638128900527954,
+      "max_total": 10.641903638839722,
+      "median_smtp_accept": 0.4666604995727539,
+      "median_submit": null,
+      "median_visible": null,
+      "errors": {}
+    },
+    "189->qq": {
+      "n": 5,
+      "inbox": 4,
+      "found": 4,
+      "junk": 0,
+      "median_total": 40.70843195915222,
+      "p95_total": 40.970943653583525,
+      "max_total": 40.984264612197876,
+      "median_smtp_accept": 0.47228729724884033,
+      "median_submit": null,
+      "median_visible": null,
+      "errors": {
+        "TimeoutError": 1
+      }
+    },
+    "189->139": {
+      "n": 5,
+      "inbox": 0,
+      "found": 0,
+      "junk": 0,
+      "median_total": null,
+      "p95_total": null,
+      "max_total": null,
+      "median_smtp_accept": null,
+      "median_submit": null,
+      "median_visible": null,
+      "errors": {
+        "not_visible": 4,
+        "SMTPAuthenticationError": 1
+      }
+    },
+    "189->sina": {
+      "n": 5,
+      "inbox": 5,
+      "found": 5,
+      "junk": 0,
+      "median_total": 2.8112668991088867,
+      "p95_total": 5.077679824829102,
+      "max_total": 5.157564163208008,
+      "median_smtp_accept": 0.4782569408416748,
+      "median_submit": null,
+      "median_visible": null,
+      "errors": {}
+    },
+    "139->126": {
+      "n": 5,
+      "inbox": 0,
+      "found": 0,
+      "junk": 0,
+      "median_total": null,
+      "p95_total": null,
+      "max_total": null,
+      "median_smtp_accept": null,
+      "median_submit": null,
+      "median_visible": null,
+      "errors": {
+        "SMTPDataError": 5
+      }
+    },
+    "139->163": {
+      "n": 5,
+      "inbox": 0,
+      "found": 0,
+      "junk": 0,
+      "median_total": null,
+      "p95_total": null,
+      "max_total": null,
+      "median_smtp_accept": null,
+      "median_submit": null,
+      "median_visible": null,
+      "errors": {
+        "SMTPDataError": 5
+      }
+    },
+    "139->qq": {
+      "n": 5,
+      "inbox": 0,
+      "found": 0,
+      "junk": 0,
+      "median_total": null,
+      "p95_total": null,
+      "max_total": null,
+      "median_smtp_accept": null,
+      "median_submit": null,
+      "median_visible": null,
+      "errors": {
+        "SMTPDataError": 4,
+        "TimeoutError": 1
+      }
+    },
+    "139->189": {
+      "n": 5,
+      "inbox": 0,
+      "found": 0,
+      "junk": 0,
+      "median_total": null,
+      "p95_total": null,
+      "max_total": null,
+      "median_smtp_accept": null,
+      "median_submit": null,
+      "median_visible": null,
+      "errors": {
+        "SMTPDataError": 5
+      }
+    },
+    "139->sina": {
+      "n": 5,
+      "inbox": 0,
+      "found": 0,
+      "junk": 0,
+      "median_total": null,
+      "p95_total": null,
+      "max_total": null,
+      "median_smtp_accept": null,
+      "median_submit": null,
+      "median_visible": null,
+      "errors": {
+        "SMTPDataError": 5
+      }
+    },
+    "sina->126": {
+      "n": 5,
+      "inbox": 4,
+      "found": 4,
+      "junk": 0,
+      "median_total": 12.967950582504272,
+      "p95_total": 15.063991105556488,
+      "max_total": 15.200087785720825,
+      "median_smtp_accept": 8.819695949554443,
+      "median_submit": 8.237712264060974,
+      "median_visible": 1.8810006380081177,
+      "errors": {
+        "SSLEOFError": 1
+      }
+    },
+    "sina->163": {
+      "n": 5,
+      "inbox": 4,
+      "found": 4,
+      "junk": 0,
+      "median_total": 14.246865630149841,
+      "p95_total": 18.72902317047119,
+      "max_total": 19.253047704696655,
+      "median_smtp_accept": 5.487977981567383,
+      "median_submit": 4.782809495925903,
+      "median_visible": 8.469552755355835,
+      "errors": {
+        "SSLEOFError": 1
+      }
+    },
+    "sina->qq": {
+      "n": 5,
+      "inbox": 4,
+      "found": 4,
+      "junk": 0,
+      "median_total": 40.18923199176788,
+      "p95_total": 40.277733051776885,
+      "max_total": 40.2846245765686,
+      "median_smtp_accept": 4.640586256980896,
+      "median_submit": 4.053679704666138,
+      "median_visible": 33.751688838005066,
+      "errors": {
+        "SSLEOFError": 1
+      }
+    },
+    "sina->189": {
+      "n": 5,
+      "inbox": 2,
+      "found": 2,
+      "junk": 0,
+      "median_total": 30.808569192886353,
+      "p95_total": 30.99144241809845,
+      "max_total": 31.01176166534424,
+      "median_smtp_accept": 5.216071724891663,
+      "median_submit": null,
+      "median_visible": null,
+      "errors": {
+        "SSLEOFError": 3
+      }
+    },
+    "sina->139": {
+      "n": 5,
+      "inbox": 0,
+      "found": 0,
+      "junk": 0,
+      "median_total": null,
+      "p95_total": null,
+      "max_total": null,
+      "median_smtp_accept": null,
+      "median_submit": null,
+      "median_visible": null,
+      "errors": {
+        "not_visible": 4,
+        "SSLEOFError": 1
+      }
+    }
+  },
+  "sender_effect": {
+    "126": 20.565261781215668,
+    "163": 16.638874769210815,
+    "qq": 10.329900979995728,
+    "189": 6.716766595840454,
+    "139": null,
+    "sina": 22.527717411518097
+  },
+  "receiver_effect": {
+    "126": 2.2391762733459473,
+    "163": 10.588174045085907,
+    "qq": 40.561974465847015,
+    "189": 30.737295269966125,
+    "139": null,
+    "sina": 2.6100106239318848
+  },
+  "clock_skew_pairs": [
+    "126->189",
+    "163->189",
+    "qq->189",
+    "189->126",
+    "189->163",
+    "189->qq",
+    "189->sina",
+    "sina->189"
+  ]
+}

@@ -1,0 +1,776 @@
+{
+  "rows": [
+    {
+      "mode": "off",
+      "i": 1,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793962827-825921"
+    },
+    {
+      "mode": "off",
+      "i": 10,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793963727-843518"
+    },
+    {
+      "mode": "off",
+      "i": 11,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793963827-846821"
+    },
+    {
+      "mode": "off",
+      "i": 12,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793963927-848551"
+    },
+    {
+      "mode": "off",
+      "i": 13,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793964027-850253"
+    },
+    {
+      "mode": "off",
+      "i": 14,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793964127-852088"
+    },
+    {
+      "mode": "off",
+      "i": 15,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793964227-853786"
+    },
+    {
+      "mode": "off",
+      "i": 16,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793964327-856008"
+    },
+    {
+      "mode": "off",
+      "i": 17,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793964427-857750"
+    },
+    {
+      "mode": "off",
+      "i": 18,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793964527-859436"
+    },
+    {
+      "mode": "off",
+      "i": 19,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793964627-861127"
+    },
+    {
+      "mode": "off",
+      "i": 2,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793962927-828389"
+    },
+    {
+      "mode": "off",
+      "i": 20,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793964727-862814"
+    },
+    {
+      "mode": "off",
+      "i": 3,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793963027-830492"
+    },
+    {
+      "mode": "off",
+      "i": 4,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793963127-832920"
+    },
+    {
+      "mode": "off",
+      "i": 5,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793963227-834600"
+    },
+    {
+      "mode": "off",
+      "i": 6,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793963327-836509"
+    },
+    {
+      "mode": "off",
+      "i": 7,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793963427-838156"
+    },
+    {
+      "mode": "off",
+      "i": 8,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793963527-839827"
+    },
+    {
+      "mode": "off",
+      "i": 9,
+      "exit": 124,
+      "shared": "/tmp/straypigeon-netns-1793963627-841782"
+    },
+    {
+      "mode": "on",
+      "i": 1,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793964827-864479",
+      "a": {
+        "file": {
+          "seconds": 0.12077045440673828,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "initiator",
+            "connected"
+          ]
+        ]
+      },
+      "b": {
+        "file": {
+          "seconds": null,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "responder",
+            "connected"
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "on",
+      "i": 10,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793964894-866177",
+      "a": {
+        "file": {
+          "seconds": 0.12132143974304199,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "initiator",
+            "connected"
+          ]
+        ]
+      },
+      "b": {
+        "file": {
+          "seconds": null,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "responder",
+            "connected"
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "on",
+      "i": 11,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793964901-866331",
+      "a": {
+        "file": {
+          "seconds": 0.12184977531433105,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "initiator",
+            "connected"
+          ]
+        ]
+      },
+      "b": {
+        "file": {
+          "seconds": null,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "responder",
+            "connected"
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "on",
+      "i": 12,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793964909-866554",
+      "a": {
+        "file": {
+          "seconds": 0.12084245681762695,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "initiator",
+            "connected"
+          ]
+        ]
+      },
+      "b": {
+        "file": {
+          "seconds": null,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "responder",
+            "connected"
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "on",
+      "i": 13,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793964916-866713",
+      "a": {
+        "file": {
+          "seconds": 0.12078666687011719,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "initiator",
+            "connected"
+          ]
+        ]
+      },
+      "b": {
+        "file": {
+          "seconds": null,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "responder",
+            "connected"
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "on",
+      "i": 14,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793964923-866867",
+      "a": {
+        "file": {
+          "seconds": 0.12080550193786621,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "initiator",
+            "connected"
+          ]
+        ]
+      },
+      "b": {
+        "file": {
+          "seconds": null,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "responder",
+            "connected"
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "on",
+      "i": 15,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793964930-867025",
+      "a": {
+        "file": {
+          "seconds": 0.12086629867553711,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "initiator",
+            "connected"
+          ]
+        ]
+      },
+      "b": {
+        "file": {
+          "seconds": null,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "responder",
+            "connected"
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "on",
+      "i": 16,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793964938-867202",
+      "a": {
+        "file": {
+          "seconds": 0.12073779106140137,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "initiator",
+            "connected"
+          ]
+        ]
+      },
+      "b": {
+        "file": {
+          "seconds": null,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "responder",
+            "connected"
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "on",
+      "i": 17,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793964946-867431",
+      "a": {
+        "file": {
+          "seconds": 0.12102103233337402,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "initiator",
+            "connected"
+          ]
+        ]
+      },
+      "b": {
+        "file": {
+          "seconds": null,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "responder",
+            "connected"
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "on",
+      "i": 18,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793964953-867583",
+      "a": {
+        "file": {
+          "seconds": 0.12092876434326172,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "initiator",
+            "connected"
+          ]
+        ]
+      },
+      "b": {
+        "file": {
+          "seconds": null,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "responder",
+            "connected"
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "on",
+      "i": 19,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793964960-867777",
+      "a": {
+        "file": {
+          "seconds": 0.1411135196685791,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "initiator",
+            "connected"
+          ]
+        ]
+      },
+      "b": {
+        "file": {
+          "seconds": null,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "responder",
+            "connected"
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "on",
+      "i": 2,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793964834-864638",
+      "a": {
+        "file": {
+          "seconds": 0.12077927589416504,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "initiator",
+            "connected"
+          ]
+        ]
+      },
+      "b": {
+        "file": {
+          "seconds": null,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "responder",
+            "connected"
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "on",
+      "i": 20,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793964968-867937",
+      "a": {
+        "file": {
+          "seconds": 0.12087583541870117,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "initiator",
+            "connected"
+          ]
+        ]
+      },
+      "b": {
+        "file": {
+          "seconds": null,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "responder",
+            "connected"
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "on",
+      "i": 3,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793964842-864859",
+      "a": {
+        "file": {
+          "seconds": 0.12072372436523438,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "initiator",
+            "connected"
+          ]
+        ]
+      },
+      "b": {
+        "file": {
+          "seconds": null,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "responder",
+            "connected"
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "on",
+      "i": 4,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793964849-865020",
+      "a": {
+        "file": {
+          "seconds": 0.1207132339477539,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "initiator",
+            "connected"
+          ]
+        ]
+      },
+      "b": {
+        "file": {
+          "seconds": null,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "responder",
+            "connected"
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "on",
+      "i": 5,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793964856-865193",
+      "a": {
+        "file": {
+          "seconds": 0.1412372589111328,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "initiator",
+            "connected"
+          ]
+        ]
+      },
+      "b": {
+        "file": {
+          "seconds": null,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "responder",
+            "connected"
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "on",
+      "i": 6,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793964864-865373",
+      "a": {
+        "file": {
+          "seconds": 0.12108087539672852,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "initiator",
+            "connected"
+          ]
+        ]
+      },
+      "b": {
+        "file": {
+          "seconds": null,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "responder",
+            "connected"
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "on",
+      "i": 7,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793964871-865595",
+      "a": {
+        "file": {
+          "seconds": 0.12088656425476074,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "initiator",
+            "connected"
+          ]
+        ]
+      },
+      "b": {
+        "file": {
+          "seconds": null,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "responder",
+            "connected"
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "on",
+      "i": 8,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793964879-865777",
+      "a": {
+        "file": {
+          "seconds": 0.1207726001739502,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "initiator",
+            "connected"
+          ]
+        ]
+      },
+      "b": {
+        "file": {
+          "seconds": null,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "responder",
+            "connected"
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "on",
+      "i": 9,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793964886-865928",
+      "a": {
+        "file": {
+          "seconds": 0.12115287780761719,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "initiator",
+            "connected"
+          ]
+        ]
+      },
+      "b": {
+        "file": {
+          "seconds": null,
+          "bytes": 4194304,
+          "received": true
+        },
+        "states": [
+          [
+            "responder",
+            "connected"
+          ]
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "off": {
+      "n": 20,
+      "closed": 0,
+      "file_received": 0
+    },
+    "on": {
+      "n": 20,
+      "closed": 0,
+      "file_received": 20
+    }
+  }
+}

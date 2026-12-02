@@ -1,0 +1,61 @@
+mode=lan shared=/tmp/straypigeon-netns-1793907377-719052
+initiator_exit=2 responder_exit=2
+--- a.json
+{
+  "role": "initiator",
+  "advertise": "192.168.1.2",
+  "port": 40000,
+  "session_seconds": 0.702817440032959,
+  "quic_seconds": 0.22202038764953613,
+  "total_seconds": 0.9248378276824951,
+  "states": [
+    [
+      "initiator",
+      "connected"
+    ]
+  ],
+  "errors": [],
+  "idle_seconds": 0.0,
+  "file": {
+    "seconds": 40.00848031044006,
+    "bytes": 67108864,
+    "received": false
+  }
+}--- b.json
+{
+  "role": "responder",
+  "advertise": "192.168.1.3",
+  "port": 40000,
+  "session_seconds": 0.7035140991210938,
+  "quic_seconds": 0.12201881408691406,
+  "total_seconds": 0.8255329132080078,
+  "states": [
+    [
+      "responder",
+      "connected"
+    ]
+  ],
+  "errors": [],
+  "idle_seconds": 0.0,
+  "file": {
+    "seconds": null,
+    "bytes": 0,
+    "received": false
+  }
+}--- a.log
+[alice] INFO {'msg': 'bound', 'name': 'alice', 'peer': 'bob', 'port': 40000, 'role': 'initiator', 'signal': 'file', 'shared_dir': '/tmp/straypigeon-netns-1793907377-719052', 'advertise_host': '192.168.1.2', 'crypto': True, 'stun': [], 'keepalive': 15.0, 'replay_window': 120.0, 'quic_idle_timeout': 600.0, 'quic_ping_interval': 15.0, 'apdm_early_exit': True, 'imap_poll_interval': 0.5, 'imap_uid_cache': True}
+[alice] INFO {'msg': 'peer_ready', 'peer': '192.168.1.3:40000', 'peer_nat': 'unknown', 'peer_candidates': 1}
+Task was destroyed but it is pending!
+task: <Task pending name='Task-2' coro=<QuicChatProtocol._keepalive() done, defined at /home/Yuxiang/stray-experiments/e3test/p2p/quic_transport.py:68> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Exception ignored while closing generator <coroutine object QuicController._async_send_file at 0x7f3b75729900>:
+Traceback (most recent call last):
+  File "/home/Yuxiang/stray-experiments/e3test/p2p/gui/quic_controller.py", line 285, in _async_send_file
+    self.file_finished.emit(session_id, sender.file_id)
+RuntimeError: wrapped C/C++ object of type QuicController has been deleted
+Task was destroyed but it is pending!
+task: <Task pending name='Task-3' coro=<QuicController._async_send_file() done, defined at /home/Yuxiang/stray-experiments/e3test/p2p/gui/quic_controller.py:269> wait_for=<Future pending cb=[Task.task_wakeup()]> cb=[_chain_future.<locals>._call_set_state() at /usr/lib/python3.14/asyncio/futures.py:400]>
+--- b.log
+[bob] INFO {'msg': 'bound', 'name': 'bob', 'peer': 'alice', 'port': 40000, 'role': 'responder', 'signal': 'file', 'shared_dir': '/tmp/straypigeon-netns-1793907377-719052', 'advertise_host': '192.168.1.3', 'crypto': True, 'stun': [], 'keepalive': 15.0, 'replay_window': 120.0, 'quic_idle_timeout': 600.0, 'quic_ping_interval': 15.0, 'apdm_early_exit': True, 'imap_poll_interval': 0.5, 'imap_uid_cache': True}
+[bob] INFO {'msg': 'peer_ready', 'peer': '192.168.1.2:40000', 'peer_nat': 'unknown', 'peer_candidates': 1}
+Task was destroyed but it is pending!
+task: <Task pending name='Task-2' coro=<QuicChatProtocol._keepalive() running at /home/Yuxiang/stray-experiments/e3test/p2p/quic_transport.py:74> wait_for=<Future pending cb=[Task.task_wakeup()]>>

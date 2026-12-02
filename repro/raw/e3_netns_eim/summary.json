@@ -1,0 +1,246 @@
+{
+  "rows": [
+    {
+      "arm": "direct",
+      "i": 1,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793901585-614056",
+      "a": {
+        "quic_s": 0.06181526184082031,
+        "session_s": 0.5037581920623779,
+        "total_s": 0.5655734539031982,
+        "received": true
+      },
+      "b": {
+        "quic_s": 0.062308549880981445,
+        "session_s": 0.5027170181274414,
+        "total_s": 0.5650255680084229,
+        "received": true
+      }
+    },
+    {
+      "arm": "direct",
+      "i": 2,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793901586-614109",
+      "a": {
+        "quic_s": 0.08149242401123047,
+        "session_s": 0.5042374134063721,
+        "total_s": 0.5857298374176025,
+        "received": true
+      },
+      "b": {
+        "quic_s": 0.07825183868408203,
+        "session_s": 0.4979848861694336,
+        "total_s": 0.5762367248535156,
+        "received": true
+      }
+    },
+    {
+      "arm": "direct",
+      "i": 3,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793901587-614171",
+      "a": {
+        "quic_s": 0.06132197380065918,
+        "session_s": 0.5036814212799072,
+        "total_s": 0.5650033950805664,
+        "received": true
+      },
+      "b": {
+        "quic_s": 0.0634763240814209,
+        "session_s": 0.50482177734375,
+        "total_s": 0.5682981014251709,
+        "received": true
+      }
+    },
+    {
+      "arm": "direct",
+      "i": 4,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793901588-614229",
+      "a": {
+        "quic_s": 0.04105257987976074,
+        "session_s": 0.5030455589294434,
+        "total_s": 0.5440981388092041,
+        "received": true
+      },
+      "b": {
+        "quic_s": 0.05187654495239258,
+        "session_s": 0.504418134689331,
+        "total_s": 0.5562946796417236,
+        "received": true
+      }
+    },
+    {
+      "arm": "direct",
+      "i": 5,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793901590-614353",
+      "a": {
+        "quic_s": 0.08159303665161133,
+        "session_s": 0.5038068294525146,
+        "total_s": 0.585399866104126,
+        "received": true
+      },
+      "b": {
+        "quic_s": 0.09483170509338379,
+        "session_s": 0.5069074630737305,
+        "total_s": 0.6017391681671143,
+        "received": true
+      }
+    },
+    {
+      "arm": "newsocket",
+      "i": 1,
+      "exit": 1,
+      "shared": "/tmp/straypigeon-netns-1793901599-614802"
+    },
+    {
+      "arm": "newsocket",
+      "i": 2,
+      "exit": 1,
+      "shared": "/tmp/straypigeon-netns-1793901640-615518"
+    },
+    {
+      "arm": "newsocket",
+      "i": 3,
+      "exit": 1,
+      "shared": "/tmp/straypigeon-netns-1793901681-616209"
+    },
+    {
+      "arm": "newsocket",
+      "i": 4,
+      "exit": 1,
+      "shared": "/tmp/straypigeon-netns-1793901722-616849"
+    },
+    {
+      "arm": "newsocket",
+      "i": 5,
+      "exit": 1,
+      "shared": "/tmp/straypigeon-netns-1793901763-617557"
+    },
+    {
+      "arm": "repunch",
+      "i": 1,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793901591-614416",
+      "a": {
+        "quic_s": 0.041399240493774414,
+        "session_s": 0.5038816928863525,
+        "total_s": 0.545280933380127,
+        "received": true
+      },
+      "b": {
+        "quic_s": 0.05710935592651367,
+        "session_s": 0.506305456161499,
+        "total_s": 0.5634148120880127,
+        "received": true
+      }
+    },
+    {
+      "arm": "repunch",
+      "i": 2,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793901592-614478",
+      "a": {
+        "quic_s": 0.041428565979003906,
+        "session_s": 0.503819465637207,
+        "total_s": 0.5452480316162109,
+        "received": true
+      },
+      "b": {
+        "quic_s": 0.05194592475891113,
+        "session_s": 0.5061299800872803,
+        "total_s": 0.5580759048461914,
+        "received": true
+      }
+    },
+    {
+      "arm": "repunch",
+      "i": 3,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793901593-614534",
+      "a": {
+        "quic_s": 0.06148791313171387,
+        "session_s": 1.004319190979004,
+        "total_s": 1.0658071041107178,
+        "received": true
+      },
+      "b": {
+        "quic_s": 0.07626056671142578,
+        "session_s": 1.0041215419769287,
+        "total_s": 1.0803821086883545,
+        "received": true
+      }
+    },
+    {
+      "arm": "repunch",
+      "i": 4,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793901595-614602",
+      "a": {
+        "quic_s": 0.08132362365722656,
+        "session_s": 1.004002571105957,
+        "total_s": 1.0853261947631836,
+        "received": true
+      },
+      "b": {
+        "quic_s": 0.07975411415100098,
+        "session_s": 1.0050017833709717,
+        "total_s": 1.0847558975219727,
+        "received": true
+      }
+    },
+    {
+      "arm": "repunch",
+      "i": 5,
+      "exit": 0,
+      "shared": "/tmp/straypigeon-netns-1793901597-614739",
+      "a": {
+        "quic_s": 0.06187105178833008,
+        "session_s": 1.0033926963806152,
+        "total_s": 1.0652637481689453,
+        "received": true
+      },
+      "b": {
+        "quic_s": 0.0723731517791748,
+        "session_s": 1.0037150382995605,
+        "total_s": 1.0760881900787354,
+        "received": true
+      }
+    }
+  ],
+  "summary": {
+    "direct": {
+      "n": 5,
+      "ok": 5,
+      "quic_median_s": 0.06181526184082031,
+      "quic_all_s": [
+        0.06181526184082031,
+        0.08149242401123047,
+        0.06132197380065918,
+        0.04105257987976074,
+        0.08159303665161133
+      ]
+    },
+    "repunch": {
+      "n": 5,
+      "ok": 5,
+      "quic_median_s": 0.06148791313171387,
+      "quic_all_s": [
+        0.041399240493774414,
+        0.041428565979003906,
+        0.06148791313171387,
+        0.08132362365722656,
+        0.06187105178833008
+      ]
+    },
+    "newsocket": {
+      "n": 5,
+      "ok": 0,
+      "quic_median_s": null,
+      "quic_all_s": []
+    }
+  }
+}
